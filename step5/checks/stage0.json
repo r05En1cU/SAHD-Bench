@@ -1,0 +1,61 @@
+{
+  "stage": 0,
+  "status": "PASS",
+  "checks": [
+    {
+      "item": "EPSG:3310 specified",
+      "pass": true,
+      "evidence": "scale.md"
+    },
+    {
+      "item": "220 m/px fixed",
+      "pass": true,
+      "evidence": "scale.md"
+    },
+    {
+      "item": "baseline comparisons and multipliers",
+      "pass": true,
+      "evidence": "scale.md"
+    },
+    {
+      "item": "1992 TIGER county archives present",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "data\\raw\\06037.zip",
+          "bytes": 14684566,
+          "sha256": "d1659b81149c8dda7a57055bbe6c24d484e4101134a8f36f21e889029131c8c5",
+          "members": 14,
+          "road_parts": [
+            "TGR06037.F5A",
+            "TGR06037.F5R"
+          ]
+        },
+        {
+          "file": "data\\raw\\06059.zip",
+          "bytes": 5690942,
+          "sha256": "8cc77b2b6bfa705e3e5ab921e3b3378d766ff555bcce46e6b265f7aa38288b4e",
+          "members": 14,
+          "road_parts": [
+            "TGR06059.F5A",
+            "TGR06059.F5R"
+          ]
+        },
+        {
+          "file": "data\\raw\\06085.zip",
+          "bytes": 4702813,
+          "sha256": "76f878ac13960fa898a038fbd34f3b38e1357c2ae10614898adac926e77d0290",
+          "members": 14,
+          "road_parts": [
+            "TGR06085.F5A",
+            "TGR06085.F5R"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "no geometry before stage 0",
+      "pass": true
+    }
+  ]
+}

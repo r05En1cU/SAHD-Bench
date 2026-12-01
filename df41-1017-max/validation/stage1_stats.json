@@ -1,0 +1,14 @@
+{
+  "land_area_km2": 378.72,
+  "rivers_main": 11,
+  "river_reaches": 629,
+  "river_length_km": 456.2,
+  "lakes": {
+    "count": 12,
+    "area_km2": 6.068,
+    "all_in_depressions": true,
+    "max_depth_m": 43.8
+  },
+  "cliffs": 56,
+  "terrain_features": 841
+}

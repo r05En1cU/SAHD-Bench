@@ -1,0 +1,495 @@
+{
+ "Los Angeles Union Station": {
+  "title": "Los Angeles Union Station",
+  "extract": "Los Angeles Union Station is the main railroad station in Los Angeles, California, and the largest passenger rail terminal in the Western United States. It opened in May 1939 as the Los Angeles Union Passenger Terminal, replacing La Grande Station, Central Station, and Salt Lake Station.",
+  "coords": {
+   "lat": 34.05515,
+   "lon": -118.23525
+  },
+  "desc": "Main railroad station in Los Angeles, California"
+ },
+ "Los Angeles City Hall": {
+  "title": "Los Angeles City Hall",
+  "extract": "Los Angeles City Hall, completed in 1928, is the center of the government of the city of Los Angeles, California, and houses the mayor's office and the meeting chambers and offices of the Los Angeles City Council. It is located in the Civic Center district of downtown Los Angeles in the city block bounded by Main, Temple, First, and Spring streets, which was the heart of the city's central business district during the 1880s and 1890s.",
+  "coords": {
+   "lat": 34.0536,
+   "lon": -118.243
+  },
+  "desc": "Seat of Los Angeles's government"
+ },
+ "Los Angeles International Airport": {
+  "title": "Los Angeles International Airport",
+  "extract": "Los Angeles International Airport is the primary international airport serving Los Angeles and its surrounding metropolitan area, in the U.S. state of California. LAX is located in the Westchester neighborhood of the City of Los Angeles, 18 miles southwest of downtown Los Angeles, with the commercial and residential areas of Westchester to the north, the city of El Segundo to the south, and the city of Inglewood to the east. LAX is the closest airport to the Westside and the South Bay.",
+  "coords": {
+   "lat": 33.9425,
+   "lon": -118.40805556
+  },
+  "desc": "Airport serving Los Angeles, California, United States"
+ },
+ "Parker Center": {
+  "title": "Parker Center",
+  "extract": "Parker Center, initially named the Police Administration Building or Police Facilities Building, was the former headquarters of the Los Angeles Police Department from 1955 until October 2009. It was located in Downtown Los Angeles at 150 North Los Angeles Street. Often nicknamed \"The Glass House\", the building was named for former LAPD chief William H. Parker in 1966.",
+  "coords": {
+   "lat": 34.051926,
+   "lon": -118.240748
+  },
+  "desc": "Former headquarters of the Los Angeles Police Department"
+ },
+ "Cedars-Sinai Medical Center": {
+  "title": "Cedars-Sinai Medical Center",
+  "extract": "Cedars-Sinai Medical Center is a 919-bed teaching hospital and research center in Los Angeles, California, United States.",
+  "coords": {
+   "lat": 34.075198,
+   "lon": -118.380676
+  },
+  "desc": "Hospital in Los Angeles, California, US"
+ },
+ "Mulholland Drive": {
+  "title": "Mulholland Drive",
+  "extract": "Mulholland Drive is a street and road in the eastern Santa Monica Mountains of Southern California. It is named after pioneering Los Angeles civil engineer William Mulholland. The western rural portion in Los Angeles and Ventura counties is named Mulholland Highway. The road is featured in a significant number of films, songs, and novels. David Lynch, who wrote and directed a film named after Mulholland Drive, has said that one can feel \"the history of Hollywood\" on it. Jack Nicholson has lived on Mulholland Drive for many years, and still did as of 2025.",
+  "coords": {
+   "lat": 34.1313,
+   "lon": -118.49
+  },
+  "desc": "Street and road in Southern California"
+ },
+ "Griffith Observatory": {
+  "title": "Griffith Observatory",
+  "extract": "Griffith Observatory is an observatory in Los Angeles, California, on the south-facing slope of Mount Hollywood in Griffith Park. It commands a view of the Los Angeles Basin including Downtown Los Angeles to the southeast, Hollywood to the south, and the Pacific Ocean to the southwest. The observatory is a popular tourist attraction with a close view of the Hollywood Sign and an extensive array of space and science-related displays. Named after its benefactor, Griffith J. Griffith, admission has been free since the observatory's opening in 1935, in accordance with his will.",
+  "coords": {
+   "lat": 34.11833333,
+   "lon": -118.30033333
+  },
+  "desc": "Observatory in Los Angeles, California"
+ },
+ "The Forum (Inglewood, California)": {
+  "title": "Kia Forum",
+  "extract": "The Kia Forum, also known simply as The Forum, is a multi-purpose indoor arena in Inglewood, California, part of the Los Angeles area. Located on West Manchester Boulevard, with Pincay Drive to the south and between Kareem Court and Prairie Avenue to the east and west, it is north of SoFi Stadium, Intuit Dome, and the Hollywood Park Casino, and about 3 miles (4.8 km) east of Los Angeles International Airport (LAX).",
+  "coords": {
+   "lat": 33.95833333,
+   "lon": -118.34166667
+  },
+  "desc": "Indoor arena in Inglewood, California, U.S."
+ },
+ "Palos Verdes Peninsula": {
+  "title": "Palos Verdes Peninsula",
+  "extract": "The Palos Verdes Peninsula is a peninsular subregion of the Los Angeles metropolitan area, located within southwestern Los Angeles County, California. It is often called simply \"Palos Verdes\", and is made up of a group of cities in the Palos Verdes Hills, including Palos Verdes Estates, Rancho Palos Verdes, Rolling Hills, Rolling Hills Estates, and the unincorporated community of Westfield/Academy Hill, as well as the Los Angeles City neighborhood of San Pedro.",
+  "coords": {
+   "lat": 33.75864722,
+   "lon": -118.34584444
+  },
+  "desc": "Subregion of the Los Angeles metropolitan area in California, United States"
+ },
+ "Pershing Square (Los Angeles)": {
+  "title": "Pershing Square (Los Angeles)",
+  "extract": "Pershing Square is a small public park in Downtown Los Angeles, California, one square block in size, bounded by 5th Street to the north, 6th Street to the south, Hill Street to the east, and Olive Street to the west. Originally dedicated in 1866 by Mayor Cristóbal Aguilar as La Plaza Abaja, the square has had numerous names over the years; it was dedicated in honor of General John J. Pershing in 1918.",
+  "coords": {
+   "lat": 34.04825,
+   "lon": -118.25301
+  },
+  "desc": "Public square in Downtown Los Angeles"
+ },
+ "Compton, California": {
+  "title": "Compton, California",
+  "extract": "Compton is a city located in the Gateway Cities region of southern Los Angeles County, California, United States, situated south of downtown Los Angeles. Compton is one of the oldest cities in the county, and in May 1888, was the eighth city in Los Angeles County to incorporate. In the 2020 census, the city had a population of 95,740.",
+  "coords": {
+   "lat": 33.89666667,
+   "lon": -118.225
+  },
+  "desc": "City in California, United States"
+ },
+ "Watts, Los Angeles": {
+  "title": "Watts, Los Angeles",
+  "extract": "Watts is a neighborhood in southern Los Angeles, California. It is located within the South Los Angeles region, bordering the cities of Lynwood, Huntington Park and South Gate to the east and southeast, respectively, and the unincorporated community of Willowbrook to the south.",
+  "coords": {
+   "lat": 33.94166667,
+   "lon": -118.24166667
+  },
+  "desc": "Neighborhood of Los Angeles in California, United States"
+ },
+ "Stahl House": {
+  "title": "Stahl House",
+  "extract": "The Stahl House is a mid-century modern house in the Hollywood Hills section of Los Angeles, California, United States. Built as part of the Case Study Houses program, the house was completed in 1960 and designed by architect Pierre Koenig for the family of Buck Stahl. It is a frequent filming and photography location in films, TV shows, advertisements, and fashion shoots. The building is listed on the National Register of Historic Places and is a Los Angeles Historic-Cultural Monument.",
+  "coords": {
+   "lat": 34.100437,
+   "lon": -118.370152
+  },
+  "desc": "Historic house in Los Angeles, California"
+ },
+ "Dogpatch, San Francisco": {
+  "title": "Dogpatch, San Francisco",
+  "extract": "Dogpatch is a neighborhood in San Francisco, California, roughly half industrial and half residential. It was initially a working class neighborhood, but has experienced rapid gentrification since the 1990s. It now has similar demographics to its western neighbor Potrero Hill – an upper middle-class working professional neighborhood.",
+  "coords": {
+   "lat": 37.7606,
+   "lon": -122.39107
+  },
+  "desc": "Neighborhood in San Francisco, California, United States"
+ },
+ "Commerce, California": {
+  "title": "Commerce, California",
+  "extract": "Commerce is a city located in southeast Los Angeles County, California, United States. The population was 12,378 at the 2020 census, down from 12,823 at the 2010 census. It is usually referred to as the City of Commerce to distinguish it from the common noun. It is bordered by Vernon on the west, Los Angeles on the northwest, East Los Angeles on the north, Montebello on the east, Downey and Bell Gardens on the south, and Maywood on the southwest. The Los Angeles River forms part of its southwestern boundary, and the Rio Hondo separates it from Downey. Commerce is served by the Long Beach and Santa Ana freeways, as well as the Metrolink commuter rail service at the Commerce station.",
+  "coords": {
+   "lat": 34.00055556,
+   "lon": -118.15472222
+  },
+  "desc": "City in California, United States"
+ },
+ "Los Angeles River": {
+  "title": "Los Angeles River",
+  "extract": "The Los Angeles River, historically known as Paayme Paxaayt 'West River' by the Tongva and the Río Porciúncula 'Porciúncula River' by the Spanish, is a major river in Los Angeles County, California. Its headwaters are in the Simi Hills and Santa Susana Mountains, and it flows nearly 51 miles (82 km) from Canoga Park through the San Fernando Valley, downtown Los Angeles, and the Gateway Cities to its mouth in Long Beach, where it flows into San Pedro Bay. While the river was once free-flowing and frequently flooding, forming alluvial flood plains along its banks, it currently flows through a concrete channel on a fixed course, which was built after a series of devastating floods in the early 20th century.",
+  "coords": {
+   "lat": 33.75638889,
+   "lon": -118.18888889
+  },
+  "desc": "River in Los Angeles County, California, US"
+ },
+ "San Francisco City Hall": {
+  "title": "San Francisco City Hall",
+  "extract": "San Francisco City Hall is the seat of government for the City and County of San Francisco, California. Re-opened in 1915 in its open space area in the city's Civic Center, it is a Beaux-Arts monument to the City Beautiful movement that epitomized the high-minded American Renaissance of the 1880s to 1917. The structure's dome is taller than that of the United States Capitol by 42 feet (13 m). The present building replaced an earlier City Hall that was destroyed during the 1906 earthquake, which was two blocks from the present one.",
+  "coords": {
+   "lat": 37.77919,
+   "lon": -122.41914
+  },
+  "desc": "Seat of government of San Francisco, California"
+ },
+ "Pier 39": {
+  "title": "Pier 39",
+  "extract": "Pier 39 is a shopping center and popular tourist attraction built on a pier in San Francisco, California. At Pier 39, there are shops, restaurants, a video arcade, street performances, the Aquarium of the Bay, virtual 3D rides, and views of California sea lions hauled out on docks on Pier 39's marina. A two-story carousel is one of the pier's more dominant features, although it is not directly visible from the street and sits towards the end of the pier. The family-oriented entertainment and presence of marine mammals make this a popular tourist location for families with kids.",
+  "coords": {
+   "lat": 37.81,
+   "lon": -122.4104
+  },
+  "desc": "Shopping center and popular tourist attraction on a pier in San Francisco, California"
+ },
+ "San Francisco International Airport": {
+  "title": "San Francisco International Airport",
+  "extract": "San Francisco International Airport is the primary international airport serving the San Francisco Bay Area in the U.S. state of California. Owned and operated by the City and County of San Francisco, the airport's primary address is 780 South Airport Boulevard, San Francisco, though it is located in an unincorporated area of neighboring San Mateo County, approximately 12 miles southeast of San Francisco.",
+  "coords": {
+   "lat": 37.61888889,
+   "lon": -122.375
+  },
+  "desc": "Airport in San Mateo County, California, United States"
+ },
+ "Candlestick Park": {
+  "title": "Candlestick Park",
+  "extract": "Candlestick Park was an outdoor stadium located in the Hunters Point area of San Francisco, California, United States. It was the home of Major League Baseball's San Francisco Giants, who played there beginning in 1960 through 1999. It was also the home field of the San Francisco 49ers of the National Football League from 1971 through 2013, after which the team moved to Levi's Stadium in Santa Clara.",
+  "coords": {
+   "lat": 37.71361111,
+   "lon": -122.38611111
+  },
+  "desc": "Former stadium in San Francisco, California"
+ },
+ "Haight-Ashbury": {
+  "title": "Haight-Ashbury",
+  "extract": "Haight-Ashbury is a district of San Francisco, California, named for the intersection of Haight and Ashbury streets. It is also called the Haight and the Upper Haight. The neighborhood is known as one of the main centers of the counterculture of the 1960s.",
+  "coords": {
+   "lat": 37.77,
+   "lon": -122.4469
+  },
+  "desc": "Neighborhood in San Francisco, California, United States"
+ },
+ "Golden Gate Bridge": {
+  "title": "Golden Gate Bridge",
+  "extract": "The San Francisco Golden Gate Bridge is a suspension bridge spanning the Golden Gate, the one-mile-wide (1.6 km) strait connecting San Francisco Bay and the Pacific Ocean in California, United States. The structure links San Francisco—the northern tip of the San Francisco Peninsula—to Marin County, carrying both U.S. Route 101 and California State Route 1 across the strait. It also carries pedestrian and bicycle traffic, and is designated as part of U.S. Bicycle Route 95. Recognized by the American Society of Civil Engineers as one of the Wonders of the Modern World, the bridge is one of the most internationally recognized symbols of San Francisco and California.",
+  "coords": {
+   "lat": 37.81972222,
+   "lon": -122.47861111
+  },
+  "desc": "Bridge in the San Francisco Bay Area"
+ },
+ "San Francisco–Oakland Bay Bridge": {
+  "title": "San Francisco–Oakland Bay Bridge",
+  "extract": "The San Francisco–Oakland Bay Bridge, commonly referred to as the Bay Bridge, is a complex of two bridges and a tunnel spanning San Francisco Bay in California. As part of Interstate 80 and the direct road between San Francisco and Oakland, it carries about 260,000 vehicles a day on its two decks. It includes one of the longest bridge spans in the United States.",
+  "coords": {
+   "lat": 37.81805556,
+   "lon": -122.34666667
+  },
+  "desc": "Complex of two bridges spanning San Francisco Bay"
+ },
+ "Embarcadero Freeway": {
+  "title": "California State Route 480",
+  "extract": "State Route 480 was a state highway in San Francisco, California, United States, consisting of the elevated double-decker Embarcadero Freeway, the partly elevated Doyle Drive approach to the Golden Gate Bridge and the proposed and unbuilt section in between. The unbuilt section from Doyle Drive to Van Ness Avenue was to have been called the Golden Gate Freeway and the Embarcadero Freeway as originally planned would have extended from Van Ness along the north side of Bay Street and then along the Embarcadero to the San Francisco-Oakland Bay Bridge.",
+  "desc": "Former highway in California"
+ },
+ "Hunters Point Naval Shipyard": {
+  "title": "Hunters Point Naval Shipyard",
+  "extract": "The Hunters Point Naval Shipyard was a United States Navy shipyard in San Francisco, California, located on 638 acres (258 ha) of waterfront at Hunters Point in the southeast corner of the city.",
+  "desc": "Former US Navy installation in San Francisco"
+ },
+ "The Linq": {
+  "title": "The Linq",
+  "extract": "The Linq is a casino hotel on the Las Vegas Strip in Paradise, Nevada. It is owned and operated by Caesars Entertainment. It opened as the Flamingo Capri on October 30, 1959, on property located directly north of the original Flamingo resort. The Flamingo Capri was a 180-room motel, owned by George E. Goldberg and Flamingo employee Bill Capri.",
+  "coords": {
+   "lat": 36.1175,
+   "lon": -115.17277778
+  },
+  "desc": "Casino hotel in Paradise, Nevada"
+ },
+ "Caesars Palace": {
+  "title": "Caesars Palace",
+  "extract": "Caesars Palace is a luxury casino hotel in Paradise, Nevada, United States. The hotel is situated on the west side of the Las Vegas Strip between Bellagio and the under-construction Hard Rock Las Vegas. It is one of Las Vegas's largest and best known landmarks.",
+  "coords": {
+   "lat": 36.11777778,
+   "lon": -115.175
+  },
+  "desc": "Integrated resort in Paradise, Nevada, US"
+ },
+ "Excalibur Hotel and Casino": {
+  "title": "Excalibur Hotel and Casino",
+  "extract": "Excalibur Hotel and Casino is a casino hotel on the Las Vegas Strip in Paradise, Nevada, United States. It is owned by Vici Properties and operated by MGM Resorts International. The resort features a medieval castle theme and is named after King Arthur's mythical Excalibur sword. The property features include a 92,389 sq ft (8,583.2 m2) casino, a 28-story hotel with 3,981 rooms, and various restaurants.",
+  "coords": {
+   "lat": 36.09888889,
+   "lon": -115.17555556
+  },
+  "desc": "Hotel and casino in Paradise, Nevada"
+ },
+ "Treasure Island Hotel and Casino": {
+  "title": "Treasure Island Hotel and Casino",
+  "extract": "Treasure Island Hotel and Casino is a pirate-themed hotel and casino located on the Las Vegas Strip in Paradise, Nevada, U.S. It includes 2,885 rooms and a 47,927 sq ft (4,452.6 m2) casino. The resort is owned and operated by businessman Phil Ruffin.",
+  "coords": {
+   "lat": 36.12472222,
+   "lon": -115.17194444
+  },
+  "desc": "Casino hotel in Paradise, Nevada, US"
+ },
+ "Las Vegas Strip": {
+  "title": "Las Vegas Strip",
+  "extract": "The Las Vegas Strip is a stretch of Las Vegas Boulevard in Clark County, Nevada, that is known for its concentration of resort hotels and casinos. The Strip, as it is colloquially known, is about 4.2 mi (6.8 km) long, and is immediately south of the Las Vegas city limits in the unincorporated towns of Paradise and Winchester, but is often referred to simply as \"Las Vegas\".",
+  "desc": "Stretch of Las Vegas Boulevard with many resorts, shows, and casinos"
+ },
+ "Harry Reid International Airport": {
+  "title": "Harry Reid International Airport",
+  "extract": "Harry Reid International Airport, formerly McCarran International Airport until 2021, is an international airport serving Las Vegas as well as the surrounding Las Vegas Valley in Nevada, United States. It is located approximately five miles south of downtown Las Vegas, in the unincorporated area of Paradise, and covers 2,800 acres of land.",
+  "coords": {
+   "lat": 36.08,
+   "lon": -115.15222222
+  },
+  "desc": "International airport serving Las Vegas, Nevada, United States"
+ },
+ "Area 51": {
+  "title": "Area 51",
+  "extract": "Area 51 is a highly classified United States Air Force (USAF) facility within the Nevada Test and Training Range in southern Nevada, 83 miles (134 km) north-northwest of Las Vegas.",
+  "coords": {
+   "lat": 37.23333333,
+   "lon": -115.80833333
+  },
+  "desc": "U.S. Air Force facility in Nevada, U.S."
+ },
+ "Nellis Air Force Base": {
+  "title": "Nellis Air Force Base",
+  "extract": "Nellis Air Force Base is a United States Air Force installation in southern Nevada. Nellis hosts air combat exercises such as Exercise Red Flag and close air support exercises such as Green Flag-West flown in \"Military Operations Area (MOA) airspace\", associated with the nearby Nevada Test and Training Range (NTTR). The base also has the Combined Air and Space Operations Center-Nellis.",
+  "desc": "USAF base in Clark County, Nevada"
+ },
+ "Hoover Dam": {
+  "title": "Hoover Dam",
+  "extract": "The Hoover Dam is a concrete arch–gravity dam in the Black Canyon of the Colorado River, on the boundary between the U.S. states of Nevada and Arizona. Constructed between 1931 and 1936, during the Great Depression, it was dedicated on September 30, 1935, by President Franklin D. Roosevelt. Its construction was the result of a massive effort involving thousands of workers, and cost over 96 lives. Bills passed by Congress during its construction referred to it as Hoover Dam, but the Roosevelt administration named it Boulder Dam. In 1947, Congress reinstated the name Hoover Dam.",
+  "coords": {
+   "lat": 36.01555556,
+   "lon": -114.73777778
+  },
+  "desc": "Dam in Nevada and Arizona, US"
+ },
+ "Rachel, Nevada": {
+  "title": "Rachel, Nevada",
+  "extract": "Rachel is a census-designated place (CDP) in Lincoln County, Nevada, United States. As of the 2020 census, it had a population of 48. As the closest settlement to the Nellis Air Force Range and Area 51, Rachel enjoys a modest celebrity status, particularly among aviation enthusiasts and UFO hunters.",
+  "coords": {
+   "lat": 37.63916667,
+   "lon": -115.75416667
+  },
+  "desc": "Census-designated place in Nevada, United States"
+ },
+ "Valley of Fire State Park": {
+  "title": "Valley of Fire State Park",
+  "extract": "Valley of Fire State Park is a public recreation and nature preservation area covering nearly 46,000 acres (19,000 ha) located 16 miles (26 km) south of Overton, Nevada. The state park derives its name from red sandstone formations, the Aztec Sandstone, which formed from shifting dunes 150 million years ago. These features, which are the centerpiece of the park's attractions, often appear to be on fire when reflecting the sun's rays. It is Nevada's oldest state park, as commemorated with Nevada Historical Marker #150. It was designated as a National Natural Landmark in 1968.",
+  "coords": {
+   "lat": 36.47222222,
+   "lon": -114.5375
+  },
+  "desc": "State park in Nevada, United States"
+ },
+ "Mojave Air and Space Port": {
+  "title": "Mojave Air and Space Port",
+  "extract": "The Mojave Air and Space Port is a general-use public airport with three main areas of activity: flight testing, space industry development, and aircraft heavy maintenance and storage. Located in Mojave, California, United States, at an elevation of 2,801 feet (854 m), the three runway facility covers 2,998 acres. It is also the first facility licensed in the U.S. for horizontal launches of reusable spacecraft, having received its spaceport designation from the Federal Aviation Administration on June 17, 2004. It received the suffixed formal name Mojave Air and Space Port at Rutan Field in 2022.",
+  "desc": "Facility located in Mojave, California"
+ },
+ "Southern California Logistics Airport": {
+  "title": "Southern California Logistics Airport",
+  "extract": "Southern California Logistics Airport, also known as Victorville Airport, is a public airport located in the city of Victorville in San Bernardino County, California, approximately 50 mi (80 km) north of San Bernardino. Prior to its civil usage, the facility was George Air Force Base, from 1941 to 1992 a United States Air Force flight training facility.",
+  "coords": {
+   "lat": 34.5975,
+   "lon": -117.38305556
+  },
+  "desc": "San Bernardino County airport"
+ },
+ "Bodie, California": {
+  "title": "Bodie, California",
+  "extract": "Bodie is a ghost town in the Bodie Hills, east of the Sierra Nevada, in Mono County, California, United States. It is about 75 miles (121 km) southeast of Lake Tahoe, and 12 mi (19 km) east-southeast of Bridgeport, at an elevation of 8,379 feet (2,554 m). Bodie became a boom town in 1876 after the discovery of a profitable vein of gold; by 1879 it had 2,000 structures and a population of roughly 8,000 people.",
+  "coords": {
+   "lat": 38.21222222,
+   "lon": -119.01222222
+  },
+  "desc": "Ghost town in Mono County, California, US"
+ },
+ "Mount Diablo": {
+  "title": "Mount Diablo",
+  "extract": "Mount Diablo is a mountain of the Diablo Range, in Contra Costa County of the eastern San Francisco Bay Area in Northern California. It is south of Clayton and northeast of Danville. It is an isolated upthrust peak of 3,849 feet, visible from most of the San Francisco Bay Area. Mount Diablo appears from many angles to be a double pyramid and has many subsidiary peaks. The largest and closest is North Peak, the other half of the double pyramid, which is nearly as high in elevation at 3,557 feet (1,084 m), and is about one mile northeast of the main summit.",
+  "coords": {
+   "lat": 37.88169778,
+   "lon": -121.914155
+  },
+  "desc": "Mountain in California, US"
+ },
+ "Boulder Creek, California": {
+  "title": "Boulder Creek, California",
+  "extract": "Boulder Creek is an unincorporated place in the coastal Santa Cruz Mountains. It is a census-designated place (CDP) in Santa Cruz County, California, United States, with a population of 5,429 as of the 2020 census. Throughout its history, Boulder Creek has been home to a logging town and a resort community, as well as a counter-culture haven. Today, it is identified as the gateway to Big Basin Redwoods State Park.",
+  "coords": {
+   "lat": 37.13138889,
+   "lon": -122.12444444
+  },
+  "desc": "Census-designated place in California, United States"
+ },
+ "Bakersfield, California": {
+  "title": "Bakersfield, California",
+  "extract": "Bakersfield is a city in and the county seat of Kern County, California, United States. The city covers about 151 sq mi (390 km2) near the southern end of the San Joaquin Valley, which is located in the Central Valley region.",
+  "coords": {
+   "lat": 35.3733,
+   "lon": -119.0189
+  },
+  "desc": "City in California, United States"
+ },
+ "Santa Maria, California": {
+  "title": "Santa Maria, California",
+  "extract": "Santa Maria is a city in Santa Barbara County, California, United States. Located on the Central Coast of California, it is approximately 65 miles (105 km) northwest of Santa Barbara and 150 miles (240 km) northwest of Los Angeles. Its population was 109,707 at the 2020 census. The city is notable for its wine industry and Santa Maria–style barbecue.",
+  "coords": {
+   "lat": 34.95138889,
+   "lon": -120.43333333
+  },
+  "desc": "City in California, United States"
+ },
+ "Lake Hughes, California": {
+  "title": "Lake Hughes, California",
+  "extract": "Lake Hughes is an unincorporated community and census-designated place in northern Los Angeles County, California, United States. It is in the Sierra Pelona Mountains, northwest of Palmdale and north of the Santa Clarita Valley, in the Angeles National Forest. It is on the sag pond waters of Lake Hughes and Elizabeth Lake. The community is rural in character, with a population of 544 at the 2020 census, but also has a strong recreational element centered on the three lakes in the vicinity. The community of Elizabeth Lake is located just east of Lake Hughes, sharing the same ZIP code.",
+  "coords": {
+   "lat": 34.677,
+   "lon": -118.445
+  },
+  "desc": "Census-designated place in California, United States"
+ },
+ "Goodsprings, Nevada": {
+  "title": "Goodsprings, Nevada",
+  "extract": "Goodsprings is an unincorporated community in Clark County, Nevada, United States. The Pioneer Saloon and the Goodsprings Schoolhouse were both built in 1913 and are still in use to this day. The town was once a prosperous mining town before seeing a significant decline in the population. The population was 162 as of the 2020 census. Due to this, Goodsprings has been characterized as a ghost town.",
+  "coords": {
+   "lat": 35.83194444,
+   "lon": -115.43527778
+  },
+  "desc": "Unincorporated community in Nevada, United States"
+ },
+ "Sausalito, California": {
+  "title": "Sausalito, California",
+  "extract": "Sausalito is a city in Marin County, California, United States, located 1.5 miles southeast of Marin City, 8 miles (13 km) south-southeast of San Rafael, and about 4 miles (6 km) north of San Francisco from the Golden Gate Bridge.",
+  "coords": {
+   "lat": 37.85916667,
+   "lon": -122.48527778
+  },
+  "desc": "City in California, United States"
+ },
+ "Floriston, California": {
+  "title": "Floriston, California",
+  "extract": "Floriston is an unincorporated community and census-designated place in Nevada County, California. It is situated at an elevation of 5,400 ft (1,600 m) above sea level. Floriston is located on the Truckee River, 10 miles (16.1 km) east-northeast of Truckee. Formerly an important railroad stop and mill town, Floriston survives to this day as a small residential community. The population was 80 at the 2020 census.",
+  "coords": {
+   "lat": 39.39305556,
+   "lon": -120.01527778
+  },
+  "desc": "Census-designated place in California, United States"
+ },
+ "Big Sur": {
+  "title": "Big Sur",
+  "extract": "Big Sur is a rugged and mountainous section of the Central Coast of the U.S. state of California, between Carmel Highlands and San Simeon, where the Santa Lucia Mountains rise abruptly from the Pacific Ocean. It is frequently praised for its dramatic scenery. Big Sur has been called the \"longest and most scenic stretch of undeveloped coastline in the contiguous United States\", a sublime \"national treasure that demands extraordinary procedures to protect it from development\", and \"one of the most beautiful coastlines anywhere in the world, an isolated stretch of road, mythic in reputation\". The views, redwood forests, hiking, beaches, and other recreational opportunities have made Big Sur a popular destination for visitors from across the world. With 4.5 to 7 million visitors annually, it is among the top tourist destinations in the United States, comparable to Yosemite National Park, but with considerably fewer services, and less parking, roads, and related infrastructure.",
+  "coords": {
+   "lat": 36.299216,
+   "lon": -121.873402
+  },
+  "desc": "Coastal region of California, United States"
+ },
+ "San Mateo County, California": {
+  "title": "San Mateo County, California",
+  "extract": "San Mateo County, officially the County of San Mateo, is a county located in the U.S. state of California. As of the 2020 United States census, the population was 764,442. Redwood City is the county seat, the third-most populated city in the county after Daly City and San Mateo.",
+  "coords": {
+   "lat": 37.44,
+   "lon": -122.36
+  },
+  "desc": "County in California, United States"
+ },
+ "Groom Lake (salt flat)": {
+  "title": "Groom Lake (salt flat)",
+  "extract": "Groom Lake is a dry lake, also described as a salt flat, in Nevada. It is used for runways of the Nellis Bombing Range Test Site airport (KXTA). Part of the Area 51 USAF installation, it lies at an elevation of 4,409 ft (1,344 m) and is approximately 3.7 miles (6.0 km) from north to south and 3 miles (4.8 km) from east to west at its widest point, and is approximately 11.3 miles in circumference. Located within the namesake Groom Lake Valley portion of the Tonopah Basin, the lake is 25 mi (40 km) south of Rachel, Nevada.",
+  "coords": {
+   "lat": 37.26666667,
+   "lon": -115.8
+  },
+  "desc": "Salt flat in Area 51, in Nevada, United States"
+ },
+ "Goldstone Deep Space Communications Complex": {
+  "title": "Goldstone Deep Space Communications Complex",
+  "extract": "The Goldstone Deep Space Communications Complex (GDSCC), commonly called the Goldstone Observatory, is a satellite ground station located in Fort Irwin in the U.S. state of California. Operated by NASA's Jet Propulsion Laboratory (JPL), its main purpose is to track and communicate with interplanetary space missions. It is named after Goldstone, California, a nearby gold-mining ghost town.",
+  "coords": {
+   "lat": 35.42666667,
+   "lon": -116.89
+  },
+  "desc": "US observatory near Barstow, California"
+ },
+ "Very Large Array": {
+  "title": "Very Large Array",
+  "extract": "The Karl G. Jansky Very Large Array (VLA) is a centimeter-wavelength radio astronomy observatory in the southwestern United States built in the 1970s. It lies in central New Mexico on the Plains of San Agustin, between the towns of Magdalena and Datil, approximately 50 miles (80 km) west of Socorro. The VLA comprises 28 25-meter (82 ft) radio telescopes deployed in a Y-shaped array and all the equipment, instrumentation, and computing power to function as an interferometer. Each of the massive telescopes is mounted on double parallel railroad tracks, so the radius and density of the array can be transformed to adjust the balance between its angular resolution and its surface brightness sensitivity. Astronomers using the VLA have made key observations of black holes and protoplanetary disks around young stars, discovered magnetic filaments and traced complex gas motions at the Milky Way's center, probed the Universe's cosmological parameters, and provided new knowledge about the physical mechanisms that produce radio emission.",
+  "coords": {
+   "lat": 34.0787492,
+   "lon": -107.6177275
+  },
+  "desc": "Radio astronomy observatory in New Mexico, US"
+ },
+ "Spring Mountain Ranch State Park": {
+  "title": "Spring Mountain Ranch State Park",
+  "extract": "Spring Mountain Ranch State Park is a public recreation area located within the Red Rock Canyon National Conservation Area in Nevada's Cottonwood Valley, five miles (8.0 km) northwest of Blue Diamond, Nevada. The state park preserves the historic Sandstone Ranch, which was entered into the National Register of Historic Places as a historic district in 1976.",
+  "coords": {
+   "lat": 36.06972222,
+   "lon": -115.45055556
+  },
+  "desc": "State park in Nevada, United States"
+ },
+ "Red Rock Canyon National Conservation Area": {
+  "title": "Red Rock Canyon National Conservation Area",
+  "extract": "The Red Rock Canyon National Conservation Area in Clark County, Nevada, United States, is an area managed by the Bureau of Land Management as part of its National Landscape Conservation System, and protected as a National Conservation Area. It is about 15 miles (24 km) west of Las Vegas. More than three million people visit the area each year.",
+  "coords": {
+   "lat": 36.135574,
+   "lon": -115.42724
+  },
+  "desc": "National conservation area in Nevada, US"
+ },
+ "Monument Valley": {
+  "title": "Monument Valley",
+  "extract": "Monument Valley is a region of the Colorado Plateau characterized by a cluster of sandstone buttes, with the largest reaching 1,000 ft (300 m) above the valley floor. The most famous butte formations are located in northeastern Arizona along the Utah–Arizona state line. The valley is considered sacred by the Navajo Nation, the Native American people within whose reservation it lies.",
+  "coords": {
+   "lat": 36.98333333,
+   "lon": -110.1
+  },
+  "desc": "Region of the Colorado Plateau, US"
+ },
+ "Hollywood Sign": {
+  "title": "Hollywood Sign",
+  "extract": "The Hollywood Sign is an American landmark and cultural icon overlooking Hollywood, Los Angeles. Originally the Hollywoodland Sign, it is on Mount Lee, above Beachwood Canyon in the Santa Monica Mountains. It was originally erected in 1923 as a temporary advertisement for a local real estate development, and spelled out \"HOLLYWOODLAND\" in 50-foot-tall (15.2 m) white uppercase letters in a word 450 feet (137.2 m) long. Due to increasing recognition, the sign was left up; the last four letters \"LAND\" were removed in 1949. The sign was entirely replaced in 1978, using 45-foot-tall (13.7 m) letters in a more durable all-steel structure with concrete footings.",
+  "coords": {
+   "lat": 34.13406111,
+   "lon": -118.32159167
+  },
+  "desc": "Landmark in Los Angeles, California"
+ },
+ "Los Angeles Memorial Coliseum": {
+  "title": "Los Angeles Memorial Coliseum",
+  "extract": "The Los Angeles Memorial Coliseum is a multi-purpose stadium in the Exposition Park neighborhood of Los Angeles, California, United States. The Coliseum was commissioned in 1921 and completed in 1923 as a memorial to Los Angeles veterans of World War I. The stadium currently serves as the home of the University of Southern California Trojans football team, and is located directly adjacent to the school's main University Park campus. For most of its history the Coliseum was among the largest stadiums in the United States, seating over 100,000 for several decades.",
+  "coords": {
+   "lat": 34.01416667,
+   "lon": -118.28777778
+  },
+  "desc": "Stadium in Los Angeles, California"
+ }
+}

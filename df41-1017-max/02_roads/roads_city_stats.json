@@ -1,0 +1,17 @@
+{
+  "features": 41083,
+  "by_class": {
+    "US Highway": 196,
+    "Local": 33267,
+    "County Road": 4022,
+    "State Route": 470,
+    "Interstate": 3128
+  },
+  "length_km": {
+    "US Highway": 13.9,
+    "Local": 1186.7,
+    "County Road": 163.0,
+    "State Route": 30.9,
+    "Interstate": 167.5
+  }
+}

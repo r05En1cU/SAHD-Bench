@@ -1,0 +1,557 @@
+{
+  "source": "U.S. Census Bureau original TIGER/Line Files, 1992, vintage 0005",
+  "source_index": "https://www2.census.gov/geo/tiger/TIGER1992/",
+  "release_notes": "https://www2.census.gov/geo/tiger/TIGER1992/Readme.txt",
+  "archive_origin": "Original 1992 CD-ROMs issued in 1993 and 1994, repackaged by the Census Bureau by county.",
+  "original_documentation": {
+    "version": "https://www2.census.gov/geo/tiger/TIGER1992/Documentation/CHAPTER2.txt",
+    "geometry_and_datum": "https://www2.census.gov/geo/tiger/TIGER1992/Documentation/CHAPTER3.txt",
+    "record_layout": "https://www2.census.gov/geo/tiger/TIGER1992/Documentation/CHAPTER6.txt",
+    "CFCC": "https://www2.census.gov/geo/tiger/TIGER1992/Documentation/APPENDXE.txt"
+  },
+  "record_filter": "F51 CFCC first character A; shape vertices from F52 joined by TLID and RTSQ. Blank names preserved.",
+  "source_crs": {
+    "id": "EPSG:4267",
+    "name": "NAD27",
+    "coordinate_encoding": "signed integers in millionths of a degree"
+  },
+  "output_crs": {
+    "id": "EPSG:4326",
+    "name": "WGS 84",
+    "axis_order": "longitude, latitude"
+  },
+  "operation": {
+    "name": "NAD27 to WGS 84 (79)",
+    "id": "DERIVED_FROM(EPSG):15851",
+    "nominal_accuracy_m": 5,
+    "note": "NOAA CONUS NADCON grid shifts NAD27 to NAD83; NAD83 is treated as WGS 84 within the operation's stated accuracy. This is operation accuracy only, not accuracy of the archived TIGER road drawing.",
+    "grid": {
+      "source_url": "https://cdn.proj.org/us_noaa_conus.tif",
+      "cache_path": "tiger92-cache/us_noaa_conus.tif",
+      "sha256": "44611d823c48e5347500ee6afe40ff33d2b88cf817bf59f705ed4a4c3bd687d7",
+      "published_checksum_catalog": "https://cdn.proj.org/files.geojson"
+    }
+  },
+  "archives": [
+    {
+      "county_fips": "06001",
+      "county": "Alameda, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06001.zip",
+      "cache_path": "tiger92-cache/06001.zip",
+      "bytes": 3090192,
+      "sha256": "a1ad7242a7ff0e1890ecaf844cd39b19911fb661ced8bc64ea197cdb08236666",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06001.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 13565630,
+          "crc32": "c3a92798",
+          "member_timestamp_local_unspecified_zone": "1993-10-20T04:51:48"
+        },
+        {
+          "member": "TGR06001.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 2391690,
+          "crc32": "3398f3e8",
+          "member_timestamp_local_unspecified_zone": "1993-10-20T04:53:38"
+        }
+      ]
+    },
+    {
+      "county_fips": "06013",
+      "county": "Contra Costa, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06013.zip",
+      "cache_path": "tiger92-cache/06013.zip",
+      "bytes": 2818873,
+      "sha256": "271a44414c8852784a9a12e3ed959d746057b41390f6ff8d568b966b37dbd84d",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06013.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 12127440,
+          "crc32": "ef8a3661",
+          "member_timestamp_local_unspecified_zone": "1993-10-20T02:16:04"
+        },
+        {
+          "member": "TGR06013.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 2439780,
+          "crc32": "8fc58316",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T16:37:24"
+        }
+      ]
+    },
+    {
+      "county_fips": "06037",
+      "county": "Los Angeles, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06037.zip",
+      "cache_path": "tiger92-cache/06037.zip",
+      "bytes": 14684566,
+      "sha256": "d1659b81149c8dda7a57055bbe6c24d484e4101134a8f36f21e889029131c8c5",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06037.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 66132820,
+          "crc32": "a789a161",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T01:06:08"
+        },
+        {
+          "member": "TGR06037.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 9637530,
+          "crc32": "25a98875",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T12:00:04"
+        }
+      ]
+    },
+    {
+      "county_fips": "06039",
+      "county": "Madera, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06039.zip",
+      "cache_path": "tiger92-cache/06039.zip",
+      "bytes": 1725334,
+      "sha256": "abe065350648a4b25b7af112f7a1caa5187f81bf68d95d4106c5ff818d2241ec",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06039.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 5912150,
+          "crc32": "98fd405e",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T00:27:52"
+        },
+        {
+          "member": "TGR06039.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 3728340,
+          "crc32": "c7322a09",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T09:28:44"
+        }
+      ]
+    },
+    {
+      "county_fips": "06041",
+      "county": "Marin, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06041.zip",
+      "cache_path": "tiger92-cache/06041.zip",
+      "bytes": 1277936,
+      "sha256": "576f2ddf8a3e670d34348138a1bd6ffe4c0939c8d0e137a10d28344070b7be9c",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06041.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 4947300,
+          "crc32": "b89b374a",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T10:45:24"
+        },
+        {
+          "member": "TGR06041.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 1918140,
+          "crc32": "d354b469",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T05:01:06"
+        }
+      ]
+    },
+    {
+      "county_fips": "06043",
+      "county": "Mariposa, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06043.zip",
+      "cache_path": "tiger92-cache/06043.zip",
+      "bytes": 1119423,
+      "sha256": "9d3885f12a21bf4f6f63fa950e5be6aa1202fdd1c73eb025b929f71d579264da",
+      "zip_members": 12,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06043.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 3097640,
+          "crc32": "fc7f8c81",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T00:44:54"
+        },
+        {
+          "member": "TGR06043.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 2945460,
+          "crc32": "bd5f0775",
+          "member_timestamp_local_unspecified_zone": "1993-10-19T11:00:22"
+        }
+      ]
+    },
+    {
+      "county_fips": "06053",
+      "county": "Monterey, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06053.zip",
+      "cache_path": "tiger92-cache/06053.zip",
+      "bytes": 3475006,
+      "sha256": "82f3171cfa1243537ecf8a5e60c1e50cdf508306fee64df9472942fd732ff2e0",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06053.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 11999560,
+          "crc32": "c3b5a719",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:41:46"
+        },
+        {
+          "member": "TGR06053.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 7967820,
+          "crc32": "0d266a97",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:43:24"
+        }
+      ]
+    },
+    {
+      "county_fips": "06055",
+      "county": "Napa, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06055.zip",
+      "cache_path": "tiger92-cache/06055.zip",
+      "bytes": 561840,
+      "sha256": "61a687c2896293581cd2d8268298511025f7c987c238de214bb0bac9b340e8bd",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06055.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 2408790,
+          "crc32": "f75e7472",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T02:20:34"
+        },
+        {
+          "member": "TGR06055.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 656460,
+          "crc32": "436d5b63",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:35:56"
+        }
+      ]
+    },
+    {
+      "county_fips": "06059",
+      "county": "Orange, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06059.zip",
+      "cache_path": "tiger92-cache/06059.zip",
+      "bytes": 5690942,
+      "sha256": "8cc77b2b6bfa705e3e5ab921e3b3378d766ff555bcce46e6b265f7aa38288b4e",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06059.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 26015760,
+          "crc32": "a7bc53a3",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:46:24"
+        },
+        {
+          "member": "TGR06059.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 3416280,
+          "crc32": "da2ad5e6",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:49:54"
+        }
+      ]
+    },
+    {
+      "county_fips": "06067",
+      "county": "Sacramento, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06067.zip",
+      "cache_path": "tiger92-cache/06067.zip",
+      "bytes": 3097973,
+      "sha256": "993c0f94479d3d489af689ea776c52cf064ebafb075e91ebc904ace482dfaf2e",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06067.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 12989480,
+          "crc32": "088d645e",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T03:08:02"
+        },
+        {
+          "member": "TGR06067.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 2949030,
+          "crc32": "c1267966",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T03:24:48"
+        }
+      ]
+    },
+    {
+      "county_fips": "06075",
+      "county": "San Francisco, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06075.zip",
+      "cache_path": "tiger92-cache/06075.zip",
+      "bytes": 806175,
+      "sha256": "182a8476d3bbf1769d423d1db8a176b5d7e453676f714d1514211b51a2fa899d",
+      "zip_members": 12,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06075.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 3882630,
+          "crc32": "9fe295fd",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:40:18"
+        },
+        {
+          "member": "TGR06075.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 281190,
+          "crc32": "12e25948",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T11:40:50"
+        }
+      ]
+    },
+    {
+      "county_fips": "06077",
+      "county": "San Joaquin, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06077.zip",
+      "cache_path": "tiger92-cache/06077.zip",
+      "bytes": 1596610,
+      "sha256": "d3c774b01efdf54dc01da0535fbb2cf420819f74c3f22e145cbdf2e547fa950d",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06077.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 7152080,
+          "crc32": "570e17a4",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T16:45:42"
+        },
+        {
+          "member": "TGR06077.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 1133580,
+          "crc32": "fe831805",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T05:01:40"
+        }
+      ]
+    },
+    {
+      "county_fips": "06079",
+      "county": "San Luis Obispo, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06079.zip",
+      "cache_path": "tiger92-cache/06079.zip",
+      "bytes": 3665415,
+      "sha256": "e649880614a940c1da845e00fa23aef25ba451f37f617e0fc8bbab706ee0bad4",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06079.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 12111570,
+          "crc32": "a27ee38c",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T05:04:48"
+        },
+        {
+          "member": "TGR06079.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 8342670,
+          "crc32": "529d10b3",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T05:06:26"
+        }
+      ]
+    },
+    {
+      "county_fips": "06081",
+      "county": "San Mateo, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06081.zip",
+      "cache_path": "tiger92-cache/06081.zip",
+      "bytes": 1918135,
+      "sha256": "9f772fb5750ce1dbcf1651218d0c71f6e4a0729d109b7cc76befb72a2e5ea08d",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06081.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 7930630,
+          "crc32": "aff35385",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T05:09:20"
+        },
+        {
+          "member": "TGR06081.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 1949850,
+          "crc32": "5be76819",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T17:55:26"
+        }
+      ]
+    },
+    {
+      "county_fips": "06085",
+      "county": "Santa Clara, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06085.zip",
+      "cache_path": "tiger92-cache/06085.zip",
+      "bytes": 4702813,
+      "sha256": "76f878ac13960fa898a038fbd34f3b38e1357c2ae10614898adac926e77d0290",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06085.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 20493460,
+          "crc32": "872a42df",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T22:51:32"
+        },
+        {
+          "member": "TGR06085.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 3043530,
+          "crc32": "ed5e2c88",
+          "member_timestamp_local_unspecified_zone": "1993-10-05T20:24:18"
+        }
+      ]
+    },
+    {
+      "county_fips": "06095",
+      "county": "Solano, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06095.zip",
+      "cache_path": "tiger92-cache/06095.zip",
+      "bytes": 1499548,
+      "sha256": "b619ec5466860343edcc98a55f4de78276ec103590e8b8a344c5a40877daafaf",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06095.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 5978160,
+          "crc32": "370a54e5",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T12:42:44"
+        },
+        {
+          "member": "TGR06095.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 2158380,
+          "crc32": "bf8aff1b",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T12:43:34"
+        }
+      ]
+    },
+    {
+      "county_fips": "06097",
+      "county": "Sonoma, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06097.zip",
+      "cache_path": "tiger92-cache/06097.zip",
+      "bytes": 3089714,
+      "sha256": "215173882a7eb16228f7ecf8c0b6c864b6b2c709cd341c5ab56d22391a83ab0a",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06097.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 10988710,
+          "crc32": "32466cc7",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T09:48:20"
+        },
+        {
+          "member": "TGR06097.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 5172510,
+          "crc32": "0caf690a",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T02:34:54"
+        }
+      ]
+    },
+    {
+      "county_fips": "06109",
+      "county": "Tuolumne, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06109.zip",
+      "cache_path": "tiger92-cache/06109.zip",
+      "bytes": 2091158,
+      "sha256": "de62e840ed64ad2e1091607bc222a8e18bca479050d59ed34a8ff7a2281d0ef4",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06109.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 6132720,
+          "crc32": "127dc4fa",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T10:18:22"
+        },
+        {
+          "member": "TGR06109.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 5173980,
+          "crc32": "c20c09f9",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T03:19:12"
+        }
+      ]
+    },
+    {
+      "county_fips": "06111",
+      "county": "Ventura, CA",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06111.zip",
+      "cache_path": "tiger92-cache/06111.zip",
+      "bytes": 3541092,
+      "sha256": "4c86bd80155b22e86564a50e8fda3535caafb3816c262422152e70f7079a8ca0",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR06111.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 13325050,
+          "crc32": "130dc591",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T21:14:04"
+        },
+        {
+          "member": "TGR06111.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 5870340,
+          "crc32": "d22d262b",
+          "member_timestamp_local_unspecified_zone": "1993-10-06T22:45:58"
+        }
+      ]
+    },
+    {
+      "county_fips": "32003",
+      "county": "Clark, NV",
+      "source_url": "https://www2.census.gov/geo/tiger/TIGER1992/32/32003.zip",
+      "cache_path": "tiger92-cache/32003.zip",
+      "bytes": 4105821,
+      "sha256": "0fc32788c856cf42ded7365544ab102c4ec6c5ed20da09e38b56af04c012dce2",
+      "zip_members": 14,
+      "all_members_crc_verified": true,
+      "road_geometry_records": [
+        {
+          "member": "TGR32003.F51",
+          "record_type_and_version": "10005",
+          "uncompressed_bytes": 14494830,
+          "crc32": "30fa3c3e",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T10:05:50"
+        },
+        {
+          "member": "TGR32003.F52",
+          "record_type_and_version": "20005",
+          "uncompressed_bytes": 7292670,
+          "crc32": "77a77a2f",
+          "member_timestamp_local_unspecified_zone": "1993-10-07T10:07:52"
+        }
+      ]
+    }
+  ]
+}

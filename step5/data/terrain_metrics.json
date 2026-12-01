@@ -1,0 +1,50 @@
+{
+  "area_km2": 570077.3543016313,
+  "longest_axis_km": 1107.1202994189823,
+  "rivers": 0,
+  "river_components": 0,
+  "lakes": 42,
+  "cliff_length_km": 1.3708813125676242,
+  "dem_pixels": 3079275,
+  "local_metadata": {
+    "transform": [
+      220.0,
+      0.0,
+      -360000.0,
+      0.0,
+      -220.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "crs": [
+      "proj",
+      "lat_0",
+      "lon_0",
+      "lat_1",
+      "lat_2",
+      "x_0",
+      "y_0",
+      "datum",
+      "units",
+      "no_defs"
+    ],
+    "nodata": NaN
+  },
+  "anchor_layout": {
+    "san_fierro": [
+      -265000,
+      38000
+    ],
+    "las_venturas": [
+      555000,
+      60000
+    ],
+    "los_santos": [
+      135000,
+      -470000
+    ]
+  },
+  "layout_note": "三块真实DEM只平移；窗口间最近真实DEM样本填缝；海岸线允许设计形变"
+}

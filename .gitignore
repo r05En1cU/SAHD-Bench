@@ -1,0 +1,26 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Headless browser / temporary proof caches
+.proof-chrome/
+
+# External raw datasets & intermediate caches (reproducible via scripts / provenance manifests)
+df41-1017-max/data/raw/
+df41-1017-max/data/interim/
+gpt6.2sol-xhigh/dem-source-cache/
+gpt6.2sol-xhigh/modern-road-cache/
+gpt6.2sol-xhigh/population-cache/
+gpt6.2sol-xhigh/tiger92-cache/
+gpt6.2sol-xhigh/san-andreas-hd-data.zip
+step5/data/raw/
+step5/data/*.npy
+step5/data/dem_mosaic_epsg3310.tif

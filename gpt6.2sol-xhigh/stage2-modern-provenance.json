@@ -1,0 +1,241 @@
+{
+  "coordinate_space": "Real source coordinates before any design warp",
+  "counties": {
+    "06037": {
+      "cache_file": "modern-road-cache/tl_2025_06037_roads.zip",
+      "county": "Los Angeles County, California",
+      "indexed_features": 116602,
+      "indexed_features_by_mtfcc": {
+        "S1100": 246,
+        "S1200": 692,
+        "S1400": 110838,
+        "S1630": 4173,
+        "S1640": 36,
+        "S1730": 617
+      },
+      "indexed_line_parts": 116602,
+      "indexed_line_parts_by_mtfcc": {
+        "S1100": 246,
+        "S1200": 692,
+        "S1400": 110838,
+        "S1630": 4173,
+        "S1640": 36,
+        "S1730": 617
+      },
+      "retained_mtfcc_features": 116602,
+      "source_crs": "EPSG:4269",
+      "source_features": 121296,
+      "source_features_by_mtfcc": {
+        "S1100": 246,
+        "S1200": 692,
+        "S1400": 110838,
+        "S1500": 289,
+        "S1630": 4173,
+        "S1640": 36,
+        "S1710": 148,
+        "S1720": 1,
+        "S1730": 617,
+        "S1740": 3509,
+        "S1750": 229,
+        "S1780": 501,
+        "S1820": 15,
+        "S1830": 2
+      },
+      "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_06037_roads.zip",
+      "zip_bytes": 19938690,
+      "zip_sha256": "242425987631ce0edb0a41d447e73e6dca31432a9168f322fb55c1d00cf34871"
+    },
+    "06059": {
+      "cache_file": "modern-road-cache/tl_2025_06059_roads.zip",
+      "county": "Orange County, California",
+      "indexed_features": 53936,
+      "indexed_features_by_mtfcc": {
+        "S1100": 87,
+        "S1200": 156,
+        "S1400": 51819,
+        "S1630": 1399,
+        "S1640": 361,
+        "S1730": 114
+      },
+      "indexed_line_parts": 53936,
+      "indexed_line_parts_by_mtfcc": {
+        "S1100": 87,
+        "S1200": 156,
+        "S1400": 51819,
+        "S1630": 1399,
+        "S1640": 361,
+        "S1730": 114
+      },
+      "retained_mtfcc_features": 53936,
+      "source_crs": "EPSG:4269",
+      "source_features": 56627,
+      "source_features_by_mtfcc": {
+        "S1100": 87,
+        "S1200": 156,
+        "S1400": 51819,
+        "S1500": 184,
+        "S1630": 1399,
+        "S1640": 361,
+        "S1710": 118,
+        "S1730": 114,
+        "S1740": 1951,
+        "S1750": 205,
+        "S1780": 200,
+        "S1820": 33
+      },
+      "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_06059_roads.zip",
+      "zip_bytes": 9105456,
+      "zip_sha256": "a72c5c40271959e9e09e45b3937ad69d74e0b0561e6b0999b3e6a38d9420362f"
+    },
+    "06075": {
+      "cache_file": "modern-road-cache/tl_2025_06075_roads.zip",
+      "county": "San Francisco County, California",
+      "indexed_features": 4043,
+      "indexed_features_by_mtfcc": {
+        "S1100": 30,
+        "S1200": 34,
+        "S1400": 3715,
+        "S1630": 237,
+        "S1640": 3,
+        "S1730": 24
+      },
+      "indexed_line_parts": 4043,
+      "indexed_line_parts_by_mtfcc": {
+        "S1100": 30,
+        "S1200": 34,
+        "S1400": 3715,
+        "S1630": 237,
+        "S1640": 3,
+        "S1730": 24
+      },
+      "retained_mtfcc_features": 4043,
+      "source_crs": "EPSG:4269",
+      "source_features": 4090,
+      "source_features_by_mtfcc": {
+        "S1100": 30,
+        "S1200": 34,
+        "S1400": 3715,
+        "S1500": 2,
+        "S1630": 237,
+        "S1640": 3,
+        "S1710": 15,
+        "S1720": 2,
+        "S1730": 24,
+        "S1740": 12,
+        "S1750": 10,
+        "S1780": 4,
+        "S1820": 2
+      },
+      "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_06075_roads.zip",
+      "zip_bytes": 591384,
+      "zip_sha256": "216d1d7e37755b003389f7da6998143a4f4145db0cede470b7f40a0db3f6d1f0"
+    },
+    "06081": {
+      "cache_file": "modern-road-cache/tl_2025_06081_roads.zip",
+      "county": "San Mateo County, California",
+      "indexed_features": 10645,
+      "indexed_features_by_mtfcc": {
+        "S1100": 27,
+        "S1200": 148,
+        "S1400": 9734,
+        "S1630": 690,
+        "S1640": 13,
+        "S1730": 33
+      },
+      "indexed_line_parts": 10645,
+      "indexed_line_parts_by_mtfcc": {
+        "S1100": 27,
+        "S1200": 148,
+        "S1400": 9734,
+        "S1630": 690,
+        "S1640": 13,
+        "S1730": 33
+      },
+      "retained_mtfcc_features": 10645,
+      "source_crs": "EPSG:4269",
+      "source_features": 10820,
+      "source_features_by_mtfcc": {
+        "S1100": 27,
+        "S1200": 148,
+        "S1400": 9734,
+        "S1500": 54,
+        "S1630": 690,
+        "S1640": 13,
+        "S1710": 28,
+        "S1730": 33,
+        "S1740": 84,
+        "S1750": 5,
+        "S1780": 2,
+        "S1820": 2
+      },
+      "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_06081_roads.zip",
+      "zip_bytes": 2801608,
+      "zip_sha256": "e370e0d954a8eef56ad5c573246b2775ca43e0a52c083d4ce54eb9864be8fdca"
+    },
+    "32003": {
+      "cache_file": "modern-road-cache/tl_2025_32003_roads.zip",
+      "county": "Clark County, Nevada",
+      "indexed_features": 61906,
+      "indexed_features_by_mtfcc": {
+        "S1100": 39,
+        "S1200": 257,
+        "S1400": 60546,
+        "S1630": 1024,
+        "S1640": 28,
+        "S1730": 12
+      },
+      "indexed_line_parts": 61906,
+      "indexed_line_parts_by_mtfcc": {
+        "S1100": 39,
+        "S1200": 257,
+        "S1400": 60546,
+        "S1630": 1024,
+        "S1640": 28,
+        "S1730": 12
+      },
+      "retained_mtfcc_features": 61906,
+      "source_crs": "EPSG:4269",
+      "source_features": 63024,
+      "source_features_by_mtfcc": {
+        "S1100": 39,
+        "S1200": 257,
+        "S1400": 60546,
+        "S1500": 246,
+        "S1630": 1024,
+        "S1640": 28,
+        "S1710": 43,
+        "S1730": 12,
+        "S1740": 510,
+        "S1750": 41,
+        "S1780": 271,
+        "S1820": 7
+      },
+      "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_32003_roads.zip",
+      "zip_bytes": 10063185,
+      "zip_sha256": "d305f61fb0090fef20bab19b108cefad8a3cc61dc1532429251212c255fd140e"
+    }
+  },
+  "dataset": "TIGER/Line Shapefiles, County-based All Roads (ROADS)",
+  "included_motor_road_mtfcc": {
+    "S1100": "Primary Road",
+    "S1200": "Secondary Road",
+    "S1400": "Local Neighborhood Road, Rural Road, City Street",
+    "S1630": "Ramp",
+    "S1640": "Service Drive usually along a limited access highway",
+    "S1730": "Alley"
+  },
+  "index_crs": "EPSG:3310",
+  "match": {
+    "max_angle_deg": 35.0,
+    "method": "Union of historical segment lengths inside direction-compatible flat-ended modern segment corridors, divided by total historical line length.",
+    "min_historical_length_fraction": 0.7,
+    "tolerance_m": 35.0,
+    "use_constraint": "Corroborates historical geometry only; no unfiltered modern road geometry is an output backbone."
+  },
+  "mtfcc_reference": "https://www.census.gov/library/reference/code-lists/mt-feature-class-codes.html",
+  "official_release_page": "https://www.census.gov/geographies/mapping-files/2025/geo/tiger-line-file.html",
+  "projection_note": "EPSG:3310 is used consistently for matching; Clark County is outside its designated area of use.",
+  "publisher": "US Census Bureau",
+  "release_year": 2025,
+  "source_directory": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/"
+}

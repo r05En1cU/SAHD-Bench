@@ -1,0 +1,306 @@
+{
+  "product": "U.S. Census Bureau, 1990 Census of Population and Housing, Summary Tape File 1A (STF1A), ASCII",
+  "census_reference_date": "1990-04-01",
+  "geography": "Entire California and Nevada; native 1990 Census tracts/block numbering areas (BNAs)",
+  "source_index_url": "https://www2.census.gov/census_1990/STF1A_ASCII/",
+  "sources": {
+    "archives": {
+      "CA": {
+        "url": "https://www2.census.gov/census_1990/STF1A_ASCII/90STF1A-CA.ZIP",
+        "path": "population-cache/90STF1A-CA.ZIP",
+        "bytes": 80216812,
+        "sha256": "df75fe9f5e277af0cfc663df51606f61bb2a114638879dc4ec2079b3bedf1a78",
+        "members": [
+          {
+            "name": "STF1AxCA-F01",
+            "uncompressed_bytes": 138643440,
+            "uncompressed_sha256": "07ed55053542e57e73bad113a1649fa0403816495c31049a6466798855c818a1",
+            "zip_crc32": "30b45d9d",
+            "physical_records": 28824
+          },
+          {
+            "name": "STF1AxCA-F02",
+            "uncompressed_bytes": 138643440,
+            "uncompressed_sha256": "c9987809436a5f133367f90ff81b6f6f911d25692162da725943ec6c63a1b17f",
+            "zip_crc32": "9cc5f3ac",
+            "physical_records": 28824
+          },
+          {
+            "name": "STF1AxCA-F03",
+            "uncompressed_bytes": 138643440,
+            "uncompressed_sha256": "28905ef5ebcaf27ac2a08dc4079358f26c6c46c21cb232a29b7219144037e9b7",
+            "zip_crc32": "e4f9fee2",
+            "physical_records": 28824
+          },
+          {
+            "name": "STF1AxCA-F04",
+            "uncompressed_bytes": 138643440,
+            "uncompressed_sha256": "559b6490252f04f62329e759c89e75dc830ab2015ab1681c9289647319082245",
+            "zip_crc32": "8908333d",
+            "physical_records": 28824
+          },
+          {
+            "name": "STF1AxCA-F05",
+            "uncompressed_bytes": 108715620,
+            "uncompressed_sha256": "0c46ad0f2db7c9c9e1d713d2697fac11caab6de7480aaa5e709b1eb1271c31af",
+            "zip_crc32": "743959b2",
+            "physical_records": 22602
+          }
+        ]
+      },
+      "NV": {
+        "url": "https://www2.census.gov/census_1990/STF1A_ASCII/90STF1A-NV.ZIP",
+        "path": "population-cache/90STF1A-NV.ZIP",
+        "bytes": 3252460,
+        "sha256": "0c7907cd0f1fce09d2181fdafa5a957ad16783f7dab9fcf012a162c7de6c3f12",
+        "members": [
+          {
+            "name": "STF1AxNV-F01",
+            "uncompressed_bytes": 30485780,
+            "uncompressed_sha256": "7bfc55087ad1cba3c45d21c08ea50e48511d929e235aeb2ffb59b74f50b56ea2",
+            "zip_crc32": "233f711a",
+            "physical_records": 6338
+          }
+        ]
+      }
+    },
+    "layout_dictionary": {
+      "url": "https://www2.census.gov/census_1990/STF1A_ASCII/TechDoc/STF1CRDD.ASC",
+      "path": "population-cache/STF1CRDD.ASC",
+      "bytes": 90095,
+      "sha256": "a3bbe6b91b9d6478520610b6ea1fab7da836623d5831492e65d02b04561333d3"
+    },
+    "technical_manual": {
+      "url": "https://www2.census.gov/census_1990/STF1A_ASCII/TechDoc/D1-D90-S100-14-TECH.pdf",
+      "path": "population-cache/D1-D90-S100-14-TECH.pdf",
+      "bytes": 14831476,
+      "sha256": "e76e8c9a4ee5036adb4781782299775d47d26734990f8673aa60b970b7d8ebcd"
+    }
+  },
+  "layout": {
+    "encoding": "ASCII",
+    "physical_record_bytes_without_CRLF": 4808,
+    "first_header_bytes": 300,
+    "byte_indexing": "one-based, inclusive",
+    "select": {
+      "SUMLEV": "140",
+      "GEOCOMP": "00",
+      "CHARITER": "000",
+      "LOGRECPN": "0001",
+      "PARTREC": "0002"
+    },
+    "control_summary_levels": {
+      "050": "whole county",
+      "040": "whole state"
+    },
+    "fields": {
+      "FILEID": {
+        "start_byte": 1,
+        "end_byte": 8,
+        "width": 8,
+        "implied_decimal_places": 0
+      },
+      "STUSAB": {
+        "start_byte": 9,
+        "end_byte": 10,
+        "width": 2,
+        "implied_decimal_places": 0
+      },
+      "SUMLEV": {
+        "start_byte": 11,
+        "end_byte": 13,
+        "width": 3,
+        "implied_decimal_places": 0
+      },
+      "GEOCOMP": {
+        "start_byte": 14,
+        "end_byte": 15,
+        "width": 2,
+        "implied_decimal_places": 0
+      },
+      "CHARITER": {
+        "start_byte": 16,
+        "end_byte": 18,
+        "width": 3,
+        "implied_decimal_places": 0
+      },
+      "LOGRECNU": {
+        "start_byte": 19,
+        "end_byte": 24,
+        "width": 6,
+        "implied_decimal_places": 0
+      },
+      "LOGRECPN": {
+        "start_byte": 25,
+        "end_byte": 28,
+        "width": 4,
+        "implied_decimal_places": 0
+      },
+      "PARTREC": {
+        "start_byte": 29,
+        "end_byte": 32,
+        "width": 4,
+        "implied_decimal_places": 0
+      },
+      "TRACTBNA": {
+        "start_byte": 52,
+        "end_byte": 57,
+        "width": 6,
+        "implied_decimal_places": 2
+      },
+      "CNTY": {
+        "start_byte": 72,
+        "end_byte": 74,
+        "width": 3,
+        "implied_decimal_places": 0
+      },
+      "STATEFP": {
+        "start_byte": 133,
+        "end_byte": 134,
+        "width": 2,
+        "implied_decimal_places": 0
+      },
+      "AREALAND": {
+        "start_byte": 172,
+        "end_byte": 181,
+        "width": 10,
+        "implied_decimal_places": 3
+      },
+      "INTPTLAT": {
+        "start_byte": 269,
+        "end_byte": 277,
+        "width": 9,
+        "implied_decimal_places": 6
+      },
+      "INTPTLNG": {
+        "start_byte": 278,
+        "end_byte": 287,
+        "width": 10,
+        "implied_decimal_places": 6
+      },
+      "POP100": {
+        "start_byte": 291,
+        "end_byte": 299,
+        "width": 9,
+        "implied_decimal_places": 0
+      }
+    }
+  },
+  "method": {
+    "geoid": "STATEFP + CNTY + TRACTBNA, retaining leading zeros; turn a blank two-character tract suffix into 00",
+    "coordinates": "INTPTLNG/INTPTLAT as native signed decimal degrees; no datum assigned or transformation applied. Census internal representative points, not computed geometric or population centroids.",
+    "population": "POP100, the 100-percent population count (not an estimate or sample)",
+    "land_km2": "AREALAND / 1000, retaining native 0.001 km² precision; water area excluded",
+    "density_per_km2": "POP100 / land_km2, rounded to six decimals; empty for official zero land area (including populated rows); no substitution or imputation",
+    "note": "Points represent tract/BNA totals and cannot locate all residents within a tract or delineate tract boundaries."
+  },
+  "validation": {
+    "unique_geoid_rows": 6127,
+    "coverage": {
+      "CA": {
+        "state_fips": "06",
+        "counties": 58,
+        "tracts": 5858,
+        "population": 29760021,
+        "land_km2": "403970.311",
+        "zero_land_tracts": 46,
+        "zero_land_population": 37789,
+        "population_and_land_equal_all_county_and_state_controls": true,
+        "focus_counties": {
+          "06001": {
+            "name": "Alameda",
+            "tracts": 314,
+            "population": 1279182
+          },
+          "06013": {
+            "name": "Contra Costa",
+            "tracts": 168,
+            "population": 803732
+          },
+          "06037": {
+            "name": "Los Angeles",
+            "tracts": 1652,
+            "population": 8863164
+          },
+          "06041": {
+            "name": "Marin",
+            "tracts": 51,
+            "population": 230096
+          },
+          "06055": {
+            "name": "Napa",
+            "tracts": 20,
+            "population": 110765
+          },
+          "06075": {
+            "name": "San Francisco",
+            "tracts": 152,
+            "population": 723959
+          },
+          "06081": {
+            "name": "San Mateo",
+            "tracts": 158,
+            "population": 649623
+          },
+          "06085": {
+            "name": "Santa Clara",
+            "tracts": 385,
+            "population": 1497577
+          },
+          "06095": {
+            "name": "Solano",
+            "tracts": 74,
+            "population": 340421
+          },
+          "06097": {
+            "name": "Sonoma",
+            "tracts": 60,
+            "population": 388222
+          }
+        }
+      },
+      "NV": {
+        "state_fips": "32",
+        "counties": 17,
+        "tracts": 269,
+        "population": 1201833,
+        "land_km2": "284397.191",
+        "zero_land_tracts": 0,
+        "zero_land_population": 0,
+        "population_and_land_equal_all_county_and_state_controls": true,
+        "focus_counties": {
+          "32003": {
+            "name": "Clark",
+            "tracts": 120,
+            "population": 741459
+          }
+        }
+      }
+    },
+    "physical_parts": "All logical record identifiers paired; geography header repeated exactly across selected parts."
+  },
+  "output": {
+    "path": "stage2-population.csv",
+    "bytes": 432574,
+    "sha256": "f0e1d4a3e6b26ade84164c015ebae5679ee78c0fb2ebe29d6073ee1b6cc60d74",
+    "columns": [
+      "geoid",
+      "state_fips",
+      "county_fips",
+      "tract_bna",
+      "lon",
+      "lat",
+      "population",
+      "land_km2",
+      "density_per_km2"
+    ],
+    "encoding": "ASCII",
+    "row_order": "lexicographic geoid",
+    "rows": 6127
+  },
+  "script": {
+    "path": "stage2_population.py",
+    "bytes": 15184,
+    "sha256": "c058dd648f716ea9e0914d759713128526f40bfc25055f07da3c654c2217f430"
+  }
+}

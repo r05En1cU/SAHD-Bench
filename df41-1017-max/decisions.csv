@@ -1,0 +1,65 @@
+﻿id,landmark_hd,landmark_sa,mission_required,mission_score,visual_score,world_score,priority_score,decision,reason,status_1992
+L01,"Johnson Family Home, Grove Street (Ganton)","Johnson House (CJ's house, 1122 Grove Street)",True,5,5,4,4.55,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L02,"Sweet Johnson House, Grove Street",Sweet's House,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L03,Grove Street Cul-de-Sac (Ganton),Grove Street,True,5,5,5,4.8,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L04,Unity Union Station (El Corona Terminal),Unity Station,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L05,Los Santos City Hall (Civic Center),Los Santos City Hall,False,2,5,5,3.45,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+L06,All Saints General Hospital (Market),All Saints General Hospital,False,2,3,3,2.55,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+L07,"Police Headquarters, Pershing Square",Los Santos Police Headquarters (LSPD HQ),True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L08,Los Santos International (LSX),Los Santos International Airport,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L09,Commerce Garage (freeway underpass garage),Commerce Garage,True,5,2,3,3.7,keep,"keep: main-story location; 1992 status remains unsourced in the candidate table, so map symbol is an inferred site plan condition (see sources.md gap list)",unsourced
+L10,Verdant Bluffs (Baldwin Hills overlook),Verdant Bluffs,True,5,3,3,3.9,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L11,Mulholland Drive (Vinewood Hills),Mulholland,True,5,5,5,4.8,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L12,Madd Dogg Mansion (Vinewood Hills estate),Madd Dogg's Crib,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L13,Pershing Square (Civic Center Park),Pershing Square,True,5,3,2,3.65,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+L14,Los Santos Observatory (Verdant Bluffs),Los Santos Observatory,False,2,5,3,2.95,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+L15,Vinewood Sign,Vinewood Sign,False,2,5,5,3.45,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+L16,Mulholland Safehouse (Case Study house),Mulholland Safehouse,False,2,3,5,3.05,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+L17,Los Santos Forum (Inglewood-style arena),Los Santos Forum,False,2,4,4,3.0,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+S01,Doherty Garage (CJ's chop shop),Doherty Garage,True,5,3,4,4.15,keep,"keep: main-story location; 1992 status remains unsourced in the candidate table, so map symbol is an inferred site plan condition (see sources.md gap list)",unsourced
+S02,Turning Tricks Advanced Motoring (Driving School),Driving School,False,2,2,2,2.1,delete,optional driving school; unsourced and no main-story gate; HD keeps the Doherty hub (S01) for the act,unsourced
+S03,Zero RC (hobby shop),Zero RC,False,2,3,3,2.55,delete,optional Zero missions; unsourced hobby shop; 100% completion only,unsourced
+S04,Pier 69 (Fisherman's Wharf pier),Pier 69,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+S05,Corvin Stadium (Foster Valley),Corvin Stadium,False,2,3,4,2.8,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+S06,Easter Bay International (SFO),Easter Bay Airport,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+S07,Hashbury District,Hashbury,False,2,5,5,3.45,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+S08,Gant Bridge (Golden Gate analog),Gant Bridge,False,2,5,5,3.45,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+S09,Garver Bridge (bay crossing),Garver Bridge,False,2,4,4,3.0,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+S10,San Fierro City Hall,San Fierro City Hall,False,2,4,4,3.0,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+S11,Easter Basin Naval Station,Easter Basin Naval Station,True,5,3,3,3.9,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+S12,Market Station (Metro interchange),Market Station,True,5,3,2,3.65,keep,keep: main-story dependency confirmed; 1992 status not_built; priority mission > worldbuilding > visual > geography,not_built
+V01,Four Dragons Hotel & Casino,The Four Dragons Hotel & Casino,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V02,Caligula's Palace,Caligula's Palace,True,5,5,4,4.55,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V03,Pirate's Booty Casino (Pirates in Men's Pants),"Pirates in Men's Pants (the pirated-themed casino; user label ""Pirate's Booty"")",False,2,4,2,2.5,delete,1992 status not_built (Treasure Island opened 1993-10-26); optional safehouse with no story role,not_built
+V04,Come-A-Lot (Camelot castle casino),The Come-A-Lot,False,2,5,5,3.45,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+V05,The Strip (Las Vegas Blvd),The Strip,True,5,5,3,4.3,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V06,Las Venturas Airport (McCarran),Las Venturas Airport,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V07,Verdant Meadows Airstrip (desert airstrip),Verdant Meadows Airfield (desert airstrip),True,5,4,3,4.1,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V08,Area 69 (Restricted Area),Area 69,True,5,4,3,4.1,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V09,K.A.C.C. Military Fuel Depot,K.A.C.C. Military Aviation Fuel Depot (military base),False,2,3,3,2.55,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+V10,Sherman Dam (Nevada reservoir dam),Sherman Dam,True,5,5,4,4.55,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V11,Hunter Quarry (Rochester-style open pit),Hunter Quarry,True,5,3,3,3.9,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+V12,Abandoned Airfield / aircraft boneyard,Abandoned airstrip (Verdant Meadows aircraft graveyard),False,2,3,3,2.55,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+V13,Lil' Probe Inn (UFO bar),Lil' Probe'Inn,False,2,4,5,3.25,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+V14,The Camel's Toe (pyramid casino),The Camel's Toe,False,2,4,1,2.25,delete,1992 status not_built (Luxor opened 1993-10-15); optional safehouse with no story role,not_built
+V15,The Visage (volcano casino),The Visage,False,2,4,5,3.25,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+V16,The Pink Swan,The Pink Swan,False,2,4,5,3.25,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+V17,The Clown's Pocket,The Clown's Pocket,False,2,4,5,3.25,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+C01,Mount Chiliad (Diablo analog),Mount Chiliad,True,5,4,4,4.35,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+C02,Back o' Beyond (Big Sur backcountry),Back o' Beyond,False,2,2,3,2.35,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+C03,The Big Ear radio telescope,The Big Ear,True,5,4,2,3.85,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+C04,El Castillo del Diablo (red-rock formations),El Castillo del Diablo,False,2,3,3,2.55,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+C05,Las Brujas (ghost town),Las Brujas,True,5,3,4,4.15,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+C06,Whetstone County,Whetstone,True,5,2,3,3.7,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+C07,Angel Pine,Angel Pine,True,5,3,4,4.15,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+C08,Palomino Creek,Palomino Creek,False,2,2,3,2.35,delete,optional Catalina robbery strand; low visual/worldbuilding; rural texture covered by county labels,existing
+C09,Dillimore,Dillimore,False,2,2,3,2.35,delete,optional Catalina robbery strand; low visual/worldbuilding; rural texture covered by county labels,existing
+C10,Blueberry,Blueberry,False,2,2,3,2.35,delete,optional Catalina robbery strand; low visual/worldbuilding; rural texture covered by county labels,existing
+C11,Montgomery,Montgomery,False,2,2,3,2.35,delete,optional Catalina robbery strand; low visual/worldbuilding; rural texture covered by county labels,existing
+C12,Fort Carson,Fort Carson,False,2,2,3,2.35,delete,town scenery only; low visual/worldbuilding; county seat function represented by county label,existing
+C13,Las Payasadas,Las Payasadas,False,2,2,4,2.6,delete,town scenery only; low visual/worldbuilding; county label covers it,existing
+C14,Bayside,Bayside,False,2,3,4,2.8,keep,keep: selected for visual/worldbuilding texture; 1992 status existing; not on critical path,existing
+C15,Catalina's Hideout (Fern Ridge cabin),Catalina's Hideout,False,2,2,2,2.1,delete,optional Catalina strand; unsourced cabin; geography represented by Whetstone/Angel Pine,unsourced
+C16,Mike Toreno's Ranch,Mike Toreno's Ranch,True,5,2,2,3.45,keep,keep: main-story dependency confirmed; 1992 status existing; priority mission > worldbuilding > visual > geography,existing
+X01,San Fierro quake ruins (Garver Bridge approach),San Andreas earthquake freeway ruins near Garver Bridge,False,2,3,4,2.8,keep,keep: selected for visual/worldbuilding texture; 1992 status destroyed; not on critical path,destroyed
+X02,Los Santos Freeway (Century Freeway analog),Los Santos Freeway / freeway network,False,2,2,2,2.1,delete,"1992 status not_built (I-105 opened 1993); extra context row, no unique mission gate",not_built

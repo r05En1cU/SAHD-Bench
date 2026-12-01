@@ -1,0 +1,389 @@
+{
+  "files": {
+    "00_scale/00_scale.md": {
+      "exists": true,
+      "bytes": 9026
+    },
+    "01_terrain/terrain.geojson": {
+      "exists": true,
+      "bytes": 768691
+    },
+    "01_terrain/hydro.geojson": {
+      "exists": true,
+      "bytes": 409457
+    },
+    "02_roads/roads.geojson": {
+      "exists": true,
+      "bytes": 13214122
+    },
+    "03_urban/urban.gdml": {
+      "exists": true,
+      "bytes": 50045
+    },
+    "03_urban/urban.geojson": {
+      "exists": true,
+      "bytes": 52583
+    },
+    "04_landmarks/candidates.csv": {
+      "exists": true,
+      "bytes": 27513
+    },
+    "04_landmarks/decisions.csv": {
+      "exists": true,
+      "bytes": 12286
+    },
+    "04_landmarks/landmarks.geojson": {
+      "exists": true,
+      "bytes": 18432
+    },
+    "05_naming/naming.md": {
+      "exists": true,
+      "bytes": 13552
+    },
+    "06_map/map.svg": {
+      "exists": true,
+      "bytes": 4277192
+    }
+  },
+  "layers": {
+    "terrain": {
+      "land": 2,
+      "water": 30,
+      "elevation_band": 710,
+      "peak": 8,
+      "coastline": 31,
+      "coastal_cliff": 56,
+      "coast_feature": 4
+    },
+    "hydro": {
+      "river": 629,
+      "lake": 12,
+      "river_main": 11
+    },
+    "roads": {
+      "road": 30355
+    },
+    "urban": {
+      "urban_area": 3,
+      "urban_district": 13,
+      "urban_parcel": 15,
+      "steep_dead_end": 20
+    },
+    "landmarks": {
+      "landmark": 52
+    }
+  },
+  "crs": {
+    "terrain": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:EPSG::3310"
+      }
+    },
+    "hydro": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:EPSG::3310"
+      }
+    },
+    "roads": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:EPSG::3310"
+      }
+    },
+    "urban": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:EPSG::3310"
+      }
+    },
+    "landmarks": {
+      "type": "name",
+      "properties": {
+        "name": "urn:ogc:def:crs:EPSG::3310"
+      }
+    }
+  },
+  "stage1": {
+    "land_area_km2": 378.72,
+    "coastline_features": {
+      "bay_mouth_width_km": 0.98,
+      "inner_bay_width_km": 4.64,
+      "peninsula": true,
+      "delta": true,
+      "cliff_max_length_km": 4.83,
+      "cliff_count": 56
+    },
+    "rivers": {
+      "main_stems": 11,
+      "all_monotonic": true,
+      "all_source_to_outlet": true,
+      "total_reaches": 629,
+      "basins": 11,
+      "min_source_elev": 62.0,
+      "min_outlet_elev": 0.0,
+      "connected_components": 11
+    },
+    "lakes": {
+      "count": 12,
+      "area_km2": 6.068,
+      "all_in_depressions": true,
+      "max_depth_m": 43.8
+    },
+    "watershed_crossings": {
+      "checked": 11,
+      "crossing": 0,
+      "pass": true
+    },
+    "pass": true
+  },
+  "roads": {
+    "count": 30355,
+    "classes": [
+      "County Road",
+      "Interstate",
+      "Local",
+      "State Route",
+      "US Highway"
+    ],
+    "lanes_all_positive": true,
+    "length_km": 1206.6,
+    "intercity": 3,
+    "tiger_source": 30352,
+    "grade_treated": 11264,
+    "bridges": 116,
+    "roundabouts": 0,
+    "isolated_features": 0,
+    "isolated_rule": "both endpoints >50 m from every other road line; T-junctions count as connected",
+    "urban_density_km_per_km2": [
+      20.38,
+      7.12,
+      21.3
+    ],
+    "rural_density_km_per_km2": 1.37,
+    "urban_rural_ratio": 11.86,
+    "passed": true
+  },
+  "urban": {
+    "areas": [
+      [
+        "San Fierro",
+        5.53
+      ],
+      [
+        "Las Venturas",
+        7.45
+      ],
+      [
+        "Los Santos",
+        9.02
+      ]
+    ],
+    "ratios": {
+      "San Fierro": 3.59,
+      "Las Venturas": 3.34,
+      "Los Santos": 3.61
+    },
+    "all_2_5_to_4": true,
+    "districts": 13,
+    "parcels": 15,
+    "steep_dead_ends": 20,
+    "resort_parcels": 7,
+    "port_industrial": 1,
+    "bounds_km": {
+      "San Fierro": [
+        7.21,
+        5.0
+      ],
+      "Las Venturas": [
+        5.33,
+        3.48
+      ],
+      "Los Santos": [
+        6.5,
+        8.35
+      ]
+    },
+    "gdml_valid": true,
+    "gdml_features": 51
+  },
+  "landmarks": {
+    "candidates": 64,
+    "decisions": 64,
+    "keep": 52,
+    "delete": 12,
+    "unsourced_total": 5,
+    "unsourced_pct": 7.8,
+    "unsourced_kept": 2,
+    "mission_required": 30,
+    "mission_kept": 30,
+    "all_decisions_reason": true
+  },
+  "map": {
+    "valid_xml": true,
+    "layer_ids": [
+      "hydro_lakes",
+      "hydro_rivers",
+      "hydro_rivers_main",
+      "hydro_water",
+      "labels",
+      "landmarks",
+      "map_frame",
+      "north_arrow",
+      "roads_county",
+      "roads_interstate",
+      "roads_local",
+      "roads_state",
+      "roads_structures",
+      "roads_us",
+      "scale_bar",
+      "sidebar",
+      "steep_dead_ends",
+      "terrain_coastal_cliff",
+      "terrain_coastline",
+      "terrain_elevation_bands",
+      "terrain_land",
+      "terrain_relief",
+      "urban_area",
+      "urban_districts",
+      "urban_parcels"
+    ],
+    "bytes": 4277192,
+    "has_scale": true,
+    "has_layers": true,
+    "azimuth_315": true,
+    "altitude_35": true,
+    "scale_1_150": true,
+    "no_raster_satellite": true,
+    "scale_bar_5km_px": 400,
+    "frame_m_per_px": 12.5,
+    "frame_km": 30.0,
+    "scale_consistent": true
+  },
+  "stage1_stats": {
+    "land_area_km2": 378.72,
+    "rivers_main": 11,
+    "river_reaches": 629,
+    "river_length_km": 456.2,
+    "lakes": {
+      "count": 12,
+      "area_km2": 6.068,
+      "all_in_depressions": true,
+      "max_depth_m": 43.8
+    },
+    "cliffs": 56,
+    "terrain_features": 841
+  },
+  "stage2_stats": {
+    "features": 30355,
+    "by_class": {
+      "US Highway": 165,
+      "Local": 23825,
+      "County Road": 3310,
+      "State Route": 415,
+      "Interstate": 2640
+    },
+    "length_km": {
+      "US Highway": 18.9,
+      "Local": 854.8,
+      "County Road": 136.6,
+      "State Route": 28.6,
+      "Interstate": 167.7
+    },
+    "total_length_km": 1206.6,
+    "components": 1726,
+    "largest_component_km": 458.3,
+    "largest_share": 0.38,
+    "isolated_features": 0,
+    "urban_density_km_per_km2": [
+      20.43,
+      7.13,
+      21.32
+    ],
+    "rural_density_km_per_km2": 1.37,
+    "urban_rural_ratio": 11.87,
+    "bridges": 116,
+    "tunnels": 839,
+    "cut_fill": 1715,
+    "steep_streets": 8595,
+    "arterial_diameter_km": 19.75,
+    "arterial_components": 44
+  },
+  "stage3_stats": {
+    "cities": {
+      "san_fierro": {
+        "name": "San Fierro",
+        "area_km2": 5.53,
+        "target_km2": 4.6,
+        "sa_baseline_km2": 1.54,
+        "enlargement": 3.59,
+        "meta": {
+          "threshold_percentile": 91.7,
+          "area_target_km2": 4.6,
+          "area_cell_km2": 4.59,
+          "area_poly_km2": 5.53
+        }
+      },
+      "las_venturas": {
+        "name": "Las Venturas",
+        "area_km2": 7.45,
+        "target_km2": 6.7,
+        "sa_baseline_km2": 2.23,
+        "enlargement": 3.34,
+        "meta": {
+          "threshold_percentile": 93.4,
+          "area_target_km2": 6.7,
+          "area_cell_km2": 6.76,
+          "area_poly_km2": 7.45
+        }
+      },
+      "los_santos": {
+        "name": "Los Santos",
+        "area_km2": 9.02,
+        "target_km2": 7.6,
+        "sa_baseline_km2": 2.5,
+        "enlargement": 3.61,
+        "meta": {
+          "threshold_percentile": 93.4,
+          "area_target_km2": 7.6,
+          "area_cell_km2": 7.5,
+          "area_poly_km2": 9.02
+        }
+      }
+    },
+    "features": 51,
+    "districts": 13,
+    "parcels": 15,
+    "steep_dead_ends": 20
+  },
+  "morphology": {
+    "san_fierro": {
+      "downtown_45_135_share_pct": 30.6,
+      "n_s_share_pct": 37.8,
+      "steep_dead_ends": 20,
+      "bounds_km": [
+        7.209,
+        5.003
+      ]
+    },
+    "las_venturas": {
+      "n_s_length_km": 94.2,
+      "resort_parking_parcels": 7,
+      "bounds_km": [
+        5.33,
+        3.48
+      ]
+    },
+    "los_santos": {
+      "grid_0_90_share_pct": 52.7,
+      "port_industrial_km2": 0.828,
+      "bounds_km": [
+        6.5,
+        8.35
+      ]
+    },
+    "sf_full_45_135_share_pct": 18.0,
+    "ls_full_0_90_share_pct": 52.7
+  }
+}

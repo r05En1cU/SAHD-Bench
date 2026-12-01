@@ -1,0 +1,123 @@
+{
+  "stage": 3,
+  "status": "passed",
+  "city_metrics": {
+    "bay": {
+      "city": "San Fierro",
+      "target_km2": 9.634,
+      "as_built_km2": 9.634048,
+      "sa_zone_proxy_km2": 3.211287,
+      "multiplier": 3.000058232104449,
+      "elongation_axis_ratio": 1.523103336374654,
+      "mean_road_density_km_per_km2": 19.075450026884557,
+      "median_source_population_density_per_km2": 5950.065814298351
+    },
+    "basin": {
+      "city": "Los Santos",
+      "target_km2": 14.364,
+      "as_built_km2": 14.363904,
+      "sa_zone_proxy_km2": 4.224633,
+      "multiplier": 3.4000359321152867,
+      "elongation_axis_ratio": 1.051826391114303,
+      "mean_road_density_km_per_km2": 28.151049750946264,
+      "median_source_population_density_per_km2": 4338.357833044359,
+      "port_industrial_km2": 1.175552,
+      "freeway_grid_pieces": 30
+    },
+    "desert": {
+      "city": "Las Venturas",
+      "target_km2": 10.477,
+      "as_built_km2": 10.477056,
+      "sa_zone_proxy_km2": 3.612733,
+      "multiplier": 2.900036066877901,
+      "elongation_axis_ratio": 1.6711367281613898,
+      "mean_road_density_km_per_km2": 6.712455927238389,
+      "median_source_population_density_per_km2": 1552.2697922968935,
+      "strip_frontage_parcels": {
+        "resort_superlot": 26,
+        "surface_parking": 26
+      }
+    }
+  },
+  "parcel_counts": {
+    "hill_terraces": 2,
+    "waterfront_blocks": 2,
+    "orthogonal_inner_blocks": 14,
+    "port_industrial": 1,
+    "freeway_separated_grid": 20,
+    "resort_superlot": 26,
+    "surface_parking": 26
+  },
+  "all_connected_and_nonoverlapping": true,
+  "boundary_basis": "16m dry cells; source road length Gaussian, 1990 3-neighbor population, patch-specific suitability; no administrative polygon",
+  "gross_built_up_includes_street_space": true,
+  "gdml_reopened": {
+    "area_basis": "sum of recovered polygon areas, not union across different features",
+    "built_up_by_city": {
+      "Las Venturas": {
+        "area_m2": 10477056,
+        "components": 1,
+        "features": 1,
+        "holes": 21
+      },
+      "Los Santos": {
+        "area_m2": 14363904,
+        "components": 1,
+        "features": 1,
+        "holes": 26
+      },
+      "San Fierro": {
+        "area_m2": 9634048,
+        "components": 1,
+        "features": 1,
+        "holes": 24
+      }
+    },
+    "crs": "EPSG:3310",
+    "exact_xy_footprints": true,
+    "facets": {
+      "built_up": 40464,
+      "urban_fabric": 101288,
+      "urban_parcel": 920
+    },
+    "layers": {
+      "built_up": {
+        "area_m2": 34475008,
+        "components": 3,
+        "features": 3,
+        "holes": 71
+      },
+      "urban_fabric": {
+        "area_m2": 21280053.573216993,
+        "components": 39,
+        "features": 39,
+        "holes": 300
+      },
+      "urban_parcel": {
+        "area_m2": 876013.7133613899,
+        "components": 52,
+        "features": 52,
+        "holes": 0
+      }
+    },
+    "max_cap_area_difference_m2": 6.51925802230835e-9,
+    "offset_m": [
+      -271608,
+      -123856
+    ],
+    "placements": 13665,
+    "schema": {
+      "source": "https://raw.githubusercontent.com/Geant4/geant4/v11.4.0/source/persistency/gdml/schema/gdml.xsd",
+      "status": "passed"
+    },
+    "thickness_m": 1,
+    "watertight_oriented_tessellations": true,
+    "z_bands": 4
+  },
+  "independent_geojson_check": {
+    "features": 94,
+    "all_polygons_valid": true,
+    "city_masks_all_dry": true,
+    "nested_plots_verified": true
+  }
+}

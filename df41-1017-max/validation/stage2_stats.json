@@ -1,0 +1,35 @@
+{
+  "features": 30355,
+  "by_class": {
+    "US Highway": 165,
+    "Local": 23825,
+    "County Road": 3310,
+    "State Route": 415,
+    "Interstate": 2640
+  },
+  "length_km": {
+    "US Highway": 18.9,
+    "Local": 854.8,
+    "County Road": 136.6,
+    "State Route": 28.6,
+    "Interstate": 167.7
+  },
+  "total_length_km": 1206.6,
+  "components": 1726,
+  "largest_component_km": 458.3,
+  "largest_share": 0.38,
+  "isolated_features": 0,
+  "urban_density_km_per_km2": [
+    20.38,
+    7.12,
+    21.3
+  ],
+  "rural_density_km_per_km2": 1.37,
+  "urban_rural_ratio": 11.86,
+  "bridges": 116,
+  "tunnels": 839,
+  "cut_fill": 1715,
+  "steep_streets": 8595,
+  "arterial_diameter_km": 19.75,
+  "arterial_components": 44
+}

@@ -1,0 +1,32 @@
+patch,route_number,network,control_point,annual_aadt,pdf_page
+"bay",80,"Interstate","San Francisco, Seventh–Eighth Streets Interchange (PM 4.40)",223000,93
+"bay",280,"Interstate","San Francisco, Geneva–Ocean Avenues Interchange (PM R1.77)",145000,190
+"bay",580,"Interstate","Oakland, 106th Avenue Interchange (PM R35.71)",127000,198
+"bay",101,"US Highway","San Francisco, Lombard Street (PM 6.71; back)",70000,126
+"bay",1,"State Route","San Francisco, west junction SR 35 at Sloat Boulevard (PM 1.90; back)",68000,14
+"bay",35,"State Route","Daly City, Westmoor Avenue (PM 29.70; ahead)",26500,60
+"bay",92,"State Route","Half Moon Bay, junction SR 1 (PM 0.00; ahead)",17700,109
+"bay",24,"State Route","Oakland, Telegraph–Claremont Avenues Interchange (PM 3.06)",119000,50
+"bay",37,"State Route","Novato, junction US 101 (PM R11.20; ahead)",29500,62
+"bay",4,"State Route","Concord, Port Chicago Highway West (PM R15.44)",87000,19
+"basin",5,"Interstate","Los Angeles, East Los Angeles Interchange (PM 16.47)",294000,24
+"basin",10,"Interstate","Los Angeles, junction Route 110 / Harbor Freeway (PM 14.84)",333000,34
+"basin",110,"Interstate","East Gardena, Rosecrans Avenue Interchange (PM 11.89)",223000,135
+"basin",405,"Interstate","Los Angeles, Wilshire Boulevard Interchange (PM 31.54)",303000,196
+"basin",710,"Interstate","Long Beach, junction SR 1 / Pacific Coast Highway (PM 6.88)",117000,201
+"basin",605,"Interstate","Whittier, junction SR 72 / Whittier Boulevard Interchange (PM 13.57)",220000,199
+"basin",101,"US Highway","Los Angeles, Vignes Street Interchange (PM 0.39)",225000,119
+"basin",1,"State Route","Long Beach, junction SR 22 / Seventh Street (PM 1.97; back)",26500,9
+"basin",2,"State Route","Los Angeles, Sunset Boulevard (PM 13.19; ahead)",33000,17
+"basin",60,"State Route","Montebello, Findlay–Garfield–Wilcox avenues connections (PM 5.89)",224000,79
+"basin",91,"State Route","Compton, Central Avenue Interchange (PM R8.44; back)",218000,107
+"basin",110,"State Route","Los Angeles, Figueroa Street connections on Pasadena Freeway (PM 24.08)",152000,136
+"basin",47,"State Route","Terminal Island, Vincent Thomas Toll Bridge Plaza (PM 2.30; back)",30000,69
+"basin",57,"State Route","Diamond Bar, Diamond Bar Boulevard Interchange (PM R1.94)",184000,77
+"range",1,"State Route","Monterey County, Big Sur River Bridge (PM 46.60)",4200,12
+"delta",4,"State Route","Contra Costa–San Joaquin county line, Old River Bridge (Contra Costa PM 48.39; back)",5900,19
+"delta",160,"State Route","Contra Costa–Sacramento county line, Antioch Bridge (Contra Costa PM 1.33; ahead)",9800,158
+"delta",12,"State Route","Sacramento County, junction SR 160 east of Rio Vista (PM 0.40; ahead)",12700,38
+"sierra",120,"State Route","Mariposa County, Yosemite National Park west boundary (PM R56.51; back)",1800,143
+"sierra",140,"State Route","Mariposa County, Yosemite National Park boundary at El Portal (PM 51.80; back)",2000,152
+"sierra",49,"State Route","Oakhurst, junction SR 41 (PM 0.00; ahead)",3750,70

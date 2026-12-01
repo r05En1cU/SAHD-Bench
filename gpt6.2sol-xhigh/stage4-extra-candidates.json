@@ -1,0 +1,251 @@
+[
+  {
+    "id": "extra-liberty",
+    "name": "Saint Mark’s Bistro · Liberty City",
+    "sa_name": "Saint Mark’s Bistro / Saint Mark’s, Liberty City",
+    "real_analogue": "Mulberry Street / Little Italy（纽约街景母本，非真实同名餐厅）",
+    "lon": -73.99754,
+    "lat": 40.71847,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/36/36061.zip",
+    "status_source_kind": "1992 历史地图／Census TIGER/Line 原档",
+    "status_evidence": "原版 F51 TLID 59653800 明列 Mulberry St；1992 状态仅指街道，餐厅为虚构。",
+    "missions": [
+      "Saint Mark’s Bistro"
+    ],
+    "visual": 5,
+    "canon": 5,
+    "fit_patch": "desert",
+    "required": true,
+    "design_hint": "off-map · Liberty City outside; arrival via Las Venturas international airport"
+  },
+  {
+    "id": "extra-jefferson",
+    "name": "Jefferson Alley",
+    "sa_name": "Jefferson Alley / BMX pickup",
+    "real_analogue": "W Jefferson Boulevard 街巷网（街区母本）",
+    "lon": -118.31461,
+    "lat": 34.025612,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06037.zip",
+    "status_source_kind": "1992 历史地图／Census TIGER/Line 原档",
+    "status_evidence": "F51 TLID 141605821 为 1992 年 W Jefferson Blvd 链证；巷口玩法节点为设计，不冒称调查到游戏巷。",
+    "missions": [
+      "In the Beginning"
+    ],
+    "visual": 3,
+    "canon": 5,
+    "fit_patch": "basin",
+    "required": true,
+    "design_hint": "urban · brief intro alley"
+  },
+  {
+    "id": "extra-floodway",
+    "name": "Los Santos Flood Control Channel",
+    "sa_name": "Los Santos Storm Drain",
+    "real_analogue": "Los Angeles River city channel",
+    "lon": -118.2262147,
+    "lat": 34.0798366,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06037.zip",
+    "status_source_kind": "1992 历史地图／Census TIGER/Line 原档",
+    "status_evidence": "F57 LAND=103 / H00 / Los Angeles River，F58/F5P 给出当期面内代表点。",
+    "missions": [
+      "Just Business",
+      "Los Sepulcros",
+      "End of the Line"
+    ],
+    "visual": 4,
+    "canon": 4,
+    "fit_patch": "basin",
+    "required": true,
+    "design_hint": "urban flood channel · access off documented road network"
+  },
+  {
+    "id": "extra-junkyard",
+    "name": "Grand Senora Aircraft Salvage",
+    "sa_name": "Verdant Meadows Aircraft Graveyard",
+    "real_analogue": "Hawes Auxiliary Airport 退役秘修跑道类型母本",
+    "lon": -117.3719153,
+    "lat": 34.9227848,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06071.zip",
+    "status_source_kind": "1992 历史地图／Census TIGER/Line 原档",
+    "status_evidence": "F57 LAND=204 / D51（Hawes Auxilary Airport 原表拼法），F58/F5P 连接原版机场地块。此证不声称 1992 仍在运营。",
+    "missions": [
+      "Verdant Meadows",
+      "Learning to Fly",
+      "N.O.E.",
+      "Stowaway",
+      "Green Goo"
+    ],
+    "visual": 5,
+    "canon": 5,
+    "fit_patch": "desert",
+    "required": true,
+    "design_hint": "rural airfield runway salvage · inland and low grade"
+  },
+  {
+    "id": "extra-sf-ferry-range",
+    "name": "Yerba Buena Service Approach",
+    "sa_name": "San Fierro Bay crossing / Garver Bridge approaches",
+    "real_analogue": "Yerba Buena Island Depot",
+    "lon": -122.3614477,
+    "lat": 37.812617,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06075.zip",
+    "status_source_kind": "1992 历史地图／Census TIGER/Line 原档",
+    "status_evidence": "F57 LAND=32/D10，1992 年图载 Yerba Buena Island Depot；坐标为当期 F58/F5P 面内点。",
+    "missions": [
+      "Ran Fa Li",
+      "Amphibious Assault",
+      "The Da Nang Thang"
+    ],
+    "visual": 4,
+    "canon": 4,
+    "fit_patch": "bay",
+    "required": true,
+    "design_hint": "shore approach · upland access near bay bridge"
+  },
+  {
+    "id": "extra-dirt-race",
+    "name": "Red County Farm Circuit",
+    "sa_name": "Red County dirt race course / The Farm",
+    "real_analogue": "Mojave Narrows Regional Park（旷地与便道母本）",
+    "lon": -117.2822545,
+    "lat": 34.5211253,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06071.zip",
+    "status_source_kind": "1992 历史地图／Census TIGER/Line 原档",
+    "status_evidence": "F57 LAND=301/D85，1992 年图载 Mojave Narrows Regional Park；原版面内点。关卡赛道是设计选址，不是该公园赛事。",
+    "missions": [
+      "Wu Zi Mu",
+      "Farewell, My Love…"
+    ],
+    "visual": 3,
+    "canon": 4,
+    "fit_patch": "range",
+    "required": true,
+    "design_hint": "rural countryside road circuit · approach on existing network"
+  },
+  {
+    "id": "extra-sf-hospital",
+    "name": "San Fierro Medical Center",
+    "sa_name": "San Fierro Medical Center, Santa Flora",
+    "real_analogue": "Historic San Francisco General Hospital, 1001 Potrero Avenue",
+    "lon": -122.4066,
+    "lat": 37.7555,
+    "status": "存在",
+    "status_source_url": "https://diva.sfsu.edu/collections/kirkeberg/bundles/228633",
+    "status_source_kind": "dated municipal-area archive photograph",
+    "status_evidence": "SFSU Max Kirkeberg Collection, 1992-12 slide BHne-Peralta-000-northside-44-044. Institutional catalog identifies San Francisco General Hospital at far right; proves period presence.",
+    "missions": [
+      "Wear Flowers in Your Hair"
+    ],
+    "visual": 3,
+    "canon": 5,
+    "fit_patch": "bay",
+    "required": true,
+    "design_hint": "urban medical campus · named stop on Jethro/Dwaine employment tour"
+  },
+  {
+    "id": "extra-sf-kings",
+    "name": "King’s Street Food Stop",
+    "sa_name": "King’s hot dog van stop",
+    "real_analogue": "King St neighborhood road frontage",
+    "lon": -122.39738,
+    "lat": 37.77368,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06075.zip",
+    "status_source_kind": "1992 historical map F51",
+    "status_evidence": "F51 TLID 192287990 lists King St on the original 1992 SF release. Evidence only for neighborhood frontage, not a real itinerant vendor.",
+    "missions": [
+      "Wear Flowers in Your Hair"
+    ],
+    "visual": 2,
+    "canon": 5,
+    "fit_patch": "bay",
+    "required": true,
+    "design_hint": "urban · place transfer frontage; van is mobile, not surveyed"
+  },
+  {
+    "id": "extra-ls-market-station",
+    "name": "Market Station",
+    "sa_name": "Market Station, Downtown Los Santos",
+    "real_analogue": "7th St / Metro Center, Los Angeles",
+    "lon": -118.2581,
+    "lat": 34.0486,
+    "status": "存在",
+    "status_source_url": "https://libraryarchives.metro.net/dpgtl/employeenews/_LACTC-Metro-Moves/Moves_1991_Feb.pdf#page=1",
+    "status_source_kind": "contemporary transit agency archival bulletin",
+    "status_evidence": "LACTC February 1991 Metro Moves announces the downtown underground terminal opening. The Metro Art archive separately lists 7th St/Metro Center 1991–93.",
+    "missions": [
+      "Snail Trail"
+    ],
+    "visual": 4,
+    "canon": 5,
+    "fit_patch": "basin",
+    "required": true,
+    "design_hint": "urban transit destination distinct from Unity Station"
+  },
+  {
+    "id": "extra-ls-santa-maria",
+    "name": "Santa Maria Yacht Harbor",
+    "sa_name": "Yacht Harbor pier, Santa Maria Beach",
+    "real_analogue": "Santa Monica Pier / Looff Hippodrome dedicated landmark",
+    "lon": -118.4966,
+    "lat": 34.0097,
+    "status": "存在",
+    "status_source_url": "https://npgallery.nps.gov/NRHP/AssetDetail/937c281a-5fc7-4079-b4f2-87d34d31529f/",
+    "status_source_kind": "NPS period historic landmark register",
+    "status_evidence": "NPS record 367195 identifies the 1916 building at 276 Santa Monica Pier as designated 2/27/1987. Pier donor in place prior to 1992.",
+    "missions": [
+      "Snail Trail"
+    ],
+    "visual": 5,
+    "canon": 5,
+    "fit_patch": "basin",
+    "required": true,
+    "design_hint": "urban shore pier; target shore approach, not separate deck geometry"
+  },
+  {
+    "id": "extra-sf-naval-yard",
+    "name": "Easter Basin Naval Yard",
+    "sa_name": "Easter Basin Naval Station carrier quay",
+    "real_analogue": "Treasure Island Support Activity (harbor military donor)",
+    "lon": -122.3618937,
+    "lat": 37.8215158,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/06/06075.zip",
+    "status_source_kind": "1992 historical map F57/F58/F5P",
+    "status_evidence": "F57 LAND=43/D10 labels Treasure Island Support Activity, period land use present; aircraft carrier is a mobile scripted target, not here claimed as a real berth.",
+    "missions": [
+      "Vertical Bird"
+    ],
+    "visual": 4,
+    "canon": 5,
+    "fit_patch": "bay",
+    "required": true,
+    "design_hint": "shore naval yard, water mission departure/board from fixed shore anchor"
+  },
+  {
+    "id": "extra-lv-valle",
+    "name": "Valle Ocultado Inlet",
+    "sa_name": "Valle Ocultado, Tierra Robada spy-boat objectives",
+    "real_analogue": "Colorado River below Boulder Canyon (aquatic canyon donor)",
+    "lon": -114.7414969,
+    "lat": 36.0127767,
+    "status": "存在",
+    "status_source_url": "https://www2.census.gov/geo/tiger/TIGER1992/32/32003.zip",
+    "status_source_kind": "1992 historical map F57/F58/F5P",
+    "status_evidence": "F57 LAND=13 / H11 Colorado River in Clark County, linked original internal point verifies 1992 aquatic corridor. Spy boats not persistent geodata.",
+    "missions": [
+      "Vertical Bird"
+    ],
+    "visual": 4,
+    "canon": 5,
+    "fit_patch": "desert",
+    "required": true,
+    "design_hint": "rural canyon water approach; shoreline safety anchor for mobile targets"
+  }
+]

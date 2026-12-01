@@ -1,0 +1,47 @@
+{
+  "cities": {
+    "san_fierro": {
+      "name": "San Fierro",
+      "area_km2": 5.53,
+      "target_km2": 4.6,
+      "sa_baseline_km2": 1.54,
+      "enlargement": 3.59,
+      "meta": {
+        "threshold_percentile": 91.7,
+        "area_target_km2": 4.6,
+        "area_cell_km2": 4.59,
+        "area_poly_km2": 5.53
+      }
+    },
+    "las_venturas": {
+      "name": "Las Venturas",
+      "area_km2": 7.45,
+      "target_km2": 6.7,
+      "sa_baseline_km2": 2.23,
+      "enlargement": 3.34,
+      "meta": {
+        "threshold_percentile": 93.4,
+        "area_target_km2": 6.7,
+        "area_cell_km2": 6.76,
+        "area_poly_km2": 7.45
+      }
+    },
+    "los_santos": {
+      "name": "Los Santos",
+      "area_km2": 9.02,
+      "target_km2": 7.6,
+      "sa_baseline_km2": 2.5,
+      "enlargement": 3.61,
+      "meta": {
+        "threshold_percentile": 93.4,
+        "area_target_km2": 7.6,
+        "area_cell_km2": 7.5,
+        "area_poly_km2": 9.02
+      }
+    }
+  },
+  "features": 51,
+  "districts": 13,
+  "parcels": 15,
+  "steep_dead_ends": 20
+}

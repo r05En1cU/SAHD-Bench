@@ -1,0 +1,29 @@
+{
+  "stage": 6,
+  "status": "passed",
+  "svg": "map.svg",
+  "svg_sha256": "71bd438e9585ffb0cdd4467f26719d7ffdc861c751c457ec77bd2458d7fa1447",
+  "reference_m_per_px": 4,
+  "component_layers": [
+    "terrain",
+    "urban",
+    "hydro",
+    "roads",
+    "landmarks",
+    "naming"
+  ],
+  "landmarks_symbols": 81,
+  "landmark_text_labels": 34,
+  "inputs": {
+    "terrain.geojson": "117b3646fdfa01d0fef19b769f8d0ff70a893fd045f6d98dc2e3a5281335c8bb",
+    "hydro.geojson": "bd2ec781f1947f57782bd484e76563c1ab493037bcdda2eeb2a7612523ab139b",
+    "urban.geojson": "a07efc7a13e0b120c55a74f58b7369af21d7bc50a06a98cc49d7a874906a2c99",
+    "roads.geojson": "5dff1aef7674ee89ca367a04d762a60c72d7a08d0b9dd3ce2dac8f7c710af85c",
+    "landmarks.geojson": "d7c30345b282b68f7dd9f1ad46354167bbaecd22b9d18f96d9c6fa736435299d",
+    "naming-labels.json": "b3ccb3a90f404865eb62b3c759363a38e5053421ccbe1616df85f1c34f084a57",
+    "hillshade.png": "269b8162649fb318574efe6c57e87cac6cf5e2a2b6bc65a5c0f56de290f6f6ef"
+  },
+  "light_grid_azimuth_deg": 315,
+  "light_altitude_deg": 42,
+  "rule": "Draws existing geometry only; graphic labels, glyphs and legend are not new world objects."
+}

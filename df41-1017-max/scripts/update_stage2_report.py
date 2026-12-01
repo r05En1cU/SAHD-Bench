@@ -1,0 +1,11 @@
+p=r'D:\SAHD-Bench\df41\02_roads\method.md'
+s=open(p,encoding='utf-8').read()
+s=s.replace("最终 **30,397 条 feature / 1,208.0 km**","最终 **30,355 条 feature / 1,206.6 km**")
+s=s.replace("Interstate 167.8 km / US 18.9 / State 28.6 / County 136.6 / Local 856.0","Interstate 167.7 km / US 18.9 / State 28.6 / County 136.6 / Local 854.8")
+s=s.replace("**11.66×**（城市面内 20.79/7.20/21.62 km/km²；郊野 1.42 km/km²）","**11.86×**（城市面内 20.38/7.12/21.30 km/km²；郊野 1.37 km/km²）")
+s=s.replace("30,397 features / 1,208.0 km / lanes 全部 >0","30,355 features / 1,206.6 km / lanes 全部 >0")
+s=s.replace("1,675 个 endpoint 组件；最大组件 515.8 km（42%）","1,726 个 endpoint 组件；最大组件 458.3 km（38%）")
+s=s.replace("02_roads/roads.geojson：30,397 条 road","02_roads/roads.geojson：30,355 条 road")
+s=s.replace("故有 1,675 个 endpoint 组件","故有 1,726 个 endpoint 组件")
+open(p,'w',encoding='utf-8').write(s)
+print('updated stage2 report')

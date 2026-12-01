@@ -1,0 +1,33 @@
+{
+  "land_area_km2": 378.72,
+  "coastline_features": {
+    "bay_mouth_width_km": 0.98,
+    "inner_bay_width_km": 4.64,
+    "peninsula": true,
+    "delta": true,
+    "cliff_max_length_km": 4.83,
+    "cliff_count": 56
+  },
+  "rivers": {
+    "main_stems": 11,
+    "all_monotonic": true,
+    "all_source_to_outlet": true,
+    "total_reaches": 629,
+    "basins": 11,
+    "min_source_elev": 62.0,
+    "min_outlet_elev": 0.0,
+    "connected_components": 11
+  },
+  "lakes": {
+    "count": 12,
+    "area_km2": 6.068,
+    "all_in_depressions": true,
+    "max_depth_m": 43.8
+  },
+  "watershed_crossings": {
+    "checked": 11,
+    "crossing": 0,
+    "pass": true
+  },
+  "pass": true
+}

@@ -1,0 +1,1261 @@
+{
+  "source_urls": [
+    "https://www.gtabase.com/gta-san-andreas/missions/",
+    "https://www.grandtheftwiki.com/Missions_in_GTA_San_Andreas",
+    "https://gta.wiki/w/Missions_in_GTA_San_Andreas",
+    "https://archive.org/stream/GTA_San_Andreas_Guide_PS2/GTA_San_Andreas_Guide_PS2_djvu.txt",
+    "https://gta.wiki/w/Ivory_Towers_Drive-Thru_Mental_Clinic",
+    "https://gta.wiki/w/Blastin%27_Fools_Records_Building",
+    "https://gta.wiki/w/Flint_Water"
+  ],
+  "missions": [
+    {
+      "id": "in-the-beginning",
+      "title": "In the Beginning",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start (intro cutscene): Los Santos International Airport",
+        "Start (player control): Jefferson alley, BMX pickup",
+        "End: Johnson House, Grove Street, Ganton"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/in-the-beginning"
+    },
+    {
+      "id": "big-smoke",
+      "title": "Big Smoke",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: Johnson House, Grove Street, Ganton"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/big-smoke"
+    },
+    {
+      "id": "sweet-kendl",
+      "title": "Sweet & Kendl",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Vinewood Cemetery (also called Temple Cemetery or Los Sepulcros)",
+        "Target: BMX escape through Los Santos",
+        "End: Johnson House, Grove Street, Ganton"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/sweet-kendl"
+    },
+    {
+      "id": "ryder",
+      "title": "Ryder",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Ryder's House, Grove Street, Ganton",
+        "Target: Reece's Hair & Facial Studio, Idlewood",
+        "Target: The Well Stacked Pizza Co., Idlewood"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/ryder"
+    },
+    {
+      "id": "tagging-up-turf",
+      "title": "Tagging Up Turf",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Sweet's House, Grove Street, Ganton",
+        "Targets: gang-tag sites in Idlewood and East Los Santos"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/tagging-up-turf"
+    },
+    {
+      "id": "cleaning-the-hood",
+      "title": "Cleaning the Hood",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Sweet's House, Grove Street, Ganton",
+        "Target: B Dup's apartment",
+        "Targets: street dealer and dealer's crack den, Idlewood"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/cleaning-the-hood"
+    },
+    {
+      "id": "drive-thru",
+      "title": "Drive-Thru",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Target: Cluckin' Bell drive-through, Willowfield",
+        "Target: Ballas vehicle interception, Los Santos",
+        "Drop-off: Sweet's House, Ganton",
+        "End: Big Smoke's House, Idlewood"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/drive-thru"
+    },
+    {
+      "id": "nines-and-ak-s",
+      "title": "Nines and AK's",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Target: Emmet's gun yard, Willowfield",
+        "Drop-off: Big Smoke's House, Idlewood",
+        "End: Binco, Ganton"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/nines-and-ak-s"
+    },
+    {
+      "id": "drive-by",
+      "title": "Drive-By",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Sweet's House, Grove Street, Ganton",
+        "Targets: Ballas groups in Idlewood and Jefferson",
+        "Target: Pay 'n' Spray, Idlewood"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/drive-by"
+    },
+    {
+      "id": "sweet-s-girl",
+      "title": "Sweet's Girl",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Sweet's House, Grove Street, Ganton",
+        "Target: Sweet's girlfriend's apartment, Playa del Seville",
+        "Optional: Emmet's gun yard, Willowfield"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/sweet-s-girl"
+    },
+    {
+      "id": "cesar-vialpando",
+      "title": "Cesar Vialpando",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Target: Loco Low Co. customization garage, Willowfield",
+        "End: Unity Station lowrider meet, El Corona"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/cesar-vialpando"
+    },
+    {
+      "id": "home-invasion",
+      "title": "Home Invasion",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Ryder's House, Grove Street, Ganton",
+        "Target: Colonel Fuhrberger's house, East Beach",
+        "End: Willowfield burglary lockup, near Playa del Seville"
+      ],
+      "source_url": "https://gta.wiki/w/Home_Invasion"
+    },
+    {
+      "id": "catalyst",
+      "title": "Catalyst",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Ryder's House, Grove Street, Ganton",
+        "Target: ammunition train and rail alignment near East Los Santos and Unity Station",
+        "Target: Pay 'n' Spray, Idlewood"
+      ],
+      "source_url": "https://gta.wiki/w/Catalyst"
+    },
+    {
+      "id": "robbing-uncle-sam",
+      "title": "Robbing Uncle Sam",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Ryder's House, Grove Street, Ganton",
+        "Target: National Guard Depot, Ocean Docks",
+        "End: Willowfield lockup"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/robbing-uncle-sam"
+    },
+    {
+      "id": "og-loc",
+      "title": "OG Loc",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Big Smoke's House, Idlewood",
+        "Pickup: Los Santos Police Department, Pershing Square",
+        "Target: Freddy's house, East Los Santos",
+        "End: Burger Shot rear staff entrance, Marina"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/og-loc"
+    },
+    {
+      "id": "running-dog",
+      "title": "Running Dog",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Big Smoke's House, Idlewood",
+        "Target: Vagos meeting and escape route, East Los Santos",
+        "Optional: Emmet's gun yard, Willowfield"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/running-dog"
+    },
+    {
+      "id": "wrong-side-of-the-tracks",
+      "title": "Wrong Side of the Tracks",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Big Smoke's House, Idlewood",
+        "Target: Unity Station, El Corona",
+        "Target: Vagos train on the Los Santos–Red County railway"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/wrong-side-of-the-tracks"
+    },
+    {
+      "id": "just-business",
+      "title": "Just Business",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Big Smoke's House, Idlewood",
+        "Target: Atrium, Commerce, Los Santos",
+        "Target: scripted motorcycle escape through Los Santos, including the storm drain and sewer",
+        "End: alley in East Beach"
+      ],
+      "source_url": "https://gta.wiki/w/Just_Business"
+    },
+    {
+      "id": "life-s-a-beach",
+      "title": "Life's a Beach",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Burger Shot, Marina",
+        "Target: Santa Maria Beach party",
+        "End: Commerce lockup"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/life-s-a-beach"
+    },
+    {
+      "id": "madd-dogg-s-rhymes",
+      "title": "Madd Dogg's Rhymes",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Burger Shot, Marina",
+        "Target: Madd Dogg's Mansion and recording studio, Mulholland"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/madd-dogg-s-rhymes"
+    },
+    {
+      "id": "management-issues",
+      "title": "Management Issues",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Burger Shot, Marina",
+        "Target: replacement chauffeur's car outside a separate Burger Shot",
+        "Target: limousine rendezvous and Cathay Theater awards venue, Los Santos",
+        "End: Verona Beach pier"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/management-issues"
+    },
+    {
+      "id": "house-party",
+      "title": "House Party",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Burger Shot, Marina (daytime briefing)",
+        "Target/end: OG Loc's house and Grove Street / bridge, Ganton (night event)"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/house-party"
+    },
+    {
+      "id": "burning-desire",
+      "title": "Burning Desire",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Jim's Sticky Ring, Market",
+        "Pickup: Downtown Los Santos alley",
+        "Target: Vagos house, East Los Santos",
+        "End: Denise Robinson's house, Ganton"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/burning-desire"
+    },
+    {
+      "id": "gray-imports",
+      "title": "Gray Imports",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Jim's Sticky Ring, Market",
+        "Target: Ocean Docks warehouse and nearby escape route"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/gray-imports"
+    },
+    {
+      "id": "doberman",
+      "title": "Doberman",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Ammu-Nation, Market",
+        "Target/end: Glen Park gang territory",
+        "Optional: Ammu-Nation weapons purchase"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/doberman"
+    },
+    {
+      "id": "los-sepulcros",
+      "title": "Los Sepulcros",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Sweet's House, Grove Street, Ganton",
+        "Target: Los Sepulcros cemetery, Vinewood"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/los-sepulcros"
+    },
+    {
+      "id": "high-stakes-low-rider",
+      "title": "High Stakes, Low-Rider",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Cesar's house, El Corona",
+        "Target: starting grid near Commerce and Verdant Bluffs, then scripted Los Santos race checkpoints",
+        "End: Santa Maria Beach pier"
+      ],
+      "source_url": "https://gta.wiki/w/High_Stakes,_Low_Rider"
+    },
+    {
+      "id": "reuniting-the-families",
+      "title": "Reuniting the Families",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Target: Jefferson Motel, Jefferson",
+        "Target: rooftop/escape sequence and scripted Los Santos street route"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/reuniting-the-families"
+    },
+    {
+      "id": "the-green-sabre",
+      "title": "The Green Sabre",
+      "chapter": "Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Target: Cesar’s rendezvous and garage under the freeway north of Verdant Bluffs",
+        "Target: Ballas ambush under Mulholland Intersection",
+        "End (cutscene): Angel Pine"
+      ],
+      "source_url": "https://gta.wiki/w/The_Green_Sabre"
+    },
+    {
+      "id": "badlands",
+      "title": "Badlands",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start: Angel Pine trailer, Whetstone",
+        "Target: witness's cabin and access road on Mount Chiliad",
+        "End: camera drop in Angel Pine"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Badlands"
+    },
+    {
+      "id": "first-date",
+      "title": "First Date",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: The Welcome Pump, Dillimore",
+        "Next objective choice: any one of the four Catalina robbery sites (listed separately)"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/First_Date_(GTA_SA)"
+    },
+    {
+      "id": "tanker-commander",
+      "title": "Tanker Commander",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/target: Gasso filling station, Dillimore",
+        "End: RS Haul Depot, Flint County"
+      ],
+      "source_url": "https://gta.wiki/w/Tanker_Commander"
+    },
+    {
+      "id": "body-harvest",
+      "title": "Body Harvest",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start: U Get Inn Motel, Angel Pine",
+        "Target: The Farm, Flint County (combine harvester)",
+        "End: The Truth's farm, Leafy Hollow"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Body_Harvest"
+    },
+    {
+      "id": "king-in-exile",
+      "title": "King in Exile",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: Cesar and Kendl's trailer, Angel Pine"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/king-in-exile"
+    },
+    {
+      "id": "first-base",
+      "title": "First Base",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: Catalina's hideout, Fern Ridge",
+        "Next objective choice: any remaining Catalina robbery site"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/First_Base"
+    },
+    {
+      "id": "gone-courting",
+      "title": "Gone Courting",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: Catalina's hideout, Fern Ridge",
+        "Next objective choice: either remaining Catalina robbery site"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Gone_Courting"
+    },
+    {
+      "id": "made-in-heaven",
+      "title": "Made in Heaven",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: Catalina's hideout, Fern Ridge",
+        "Next objective: last remaining Catalina robbery site"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Made_in_Heaven"
+    },
+    {
+      "id": "local-liquor-store",
+      "title": "Local Liquor Store",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/target: liquor store, Blueberry",
+        "Targets: escaping robbers and dropped cases on countryside roads",
+        "End: Catalina's hideout, Fern Ridge"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Local_Liquor_Store"
+    },
+    {
+      "id": "against-all-odds",
+      "title": "Against All Odds",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/target: Inside Track betting shop, Montgomery",
+        "Target: Pay 'n' Spray, Dillimore",
+        "End: Catalina's hideout, Fern Ridge"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Against_All_Odds"
+    },
+    {
+      "id": "small-town-bank",
+      "title": "Small Town Bank",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/target: bank and alley, Palomino Creek",
+        "Target: rescue Catalina along the motorcycle escape route",
+        "End: Catalina's hideout, Fern Ridge"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Small_Town_Bank"
+    },
+    {
+      "id": "wu-zi-mu",
+      "title": "Wu Zi Mu",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start: race marker south of Montgomery",
+        "Target: Red County race checkpoints via Blueberry and Blueberry Acres",
+        "End: The Panopticon"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Wu_Zi_Mu_(mission)"
+    },
+    {
+      "id": "farewell-my-love",
+      "title": "Farewell, My Love...",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start: The Panopticon",
+        "Target: reverse Red County race checkpoints",
+        "End: race finish near Montgomery"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Farewell,_My_Love..."
+    },
+    {
+      "id": "are-you-going-to-san-fierro",
+      "title": "Are You Going to San Fierro?",
+      "chapter": "Countryside",
+      "required": true,
+      "location_roles": [
+        "Start/target: The Truth's farm and crop field, Leafy Hollow",
+        "End: Doherty Garage, San Fierro"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/are-you-going-to-san-fierro"
+    },
+    {
+      "id": "wear-flowers-in-your-hair",
+      "title": "Wear Flowers in Your Hair",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start/end: Doherty Garage",
+        "Target: Easter Basin filling station (Jethro)",
+        "Target: San Fierro Medical Center observation stop, Santa Flora",
+        "Target: hot dog van in King's (Dwaine)",
+        "Target: San Fierro Police Headquarters observation stop",
+        "Target: Zero RC shop, Garcia"
+      ],
+      "source_url": "https://gta.wiki/w/Wear_Flowers_in_Your_Hair"
+    },
+    {
+      "id": "555-we-tip",
+      "title": "555 We Tip",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage",
+        "Target/end: Vank Hoff Hotel valet port and underground garage, Financial district",
+        "Target: Doherty Garage for the vehicle's temporary diversion"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/555-we-tip"
+    },
+    {
+      "id": "deconstruction",
+      "title": "Deconstruction",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage",
+        "Target/end: adjacent Doherty construction site"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/deconstruction"
+    },
+    {
+      "id": "photo-opportunity",
+      "title": "Photo Opportunity",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage",
+        "Pickup: Cesar near Blueberry, Red County",
+        "Target: rooftop overlooking Cluckin' Bell, Angel Pine",
+        "End: countryside filling station (closing scene)"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Photo_Opportunity"
+    },
+    {
+      "id": "jizzy",
+      "title": "Jizzy",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage briefing",
+        "Target: Pleasure Domes club, Battery Point",
+        "Targets: Downtown hotel, rival pimp in Hashbury, and rescue stop in Foster Valley",
+        "End: preacher's limousine leaving the Downtown hotel"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Jizzy_(mission)"
+    },
+    {
+      "id": "air-raid",
+      "title": "Air Raid",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/target/end: Zero RC shop rooftop, Garcia"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/air-raid"
+    },
+    {
+      "id": "supply-lines",
+      "title": "Supply Lines...",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/end: Zero RC shop rooftop, Garcia",
+        "Targets: multiple mobile courier routes around San Fierro"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/supply-lines"
+    },
+    {
+      "id": "new-model-army",
+      "title": "New Model Army",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/end: Zero RC shop, Garcia",
+        "Target: miniature RC battlefield and rival bases"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/new-model-army"
+    },
+    {
+      "id": "t-bone-mendez",
+      "title": "T-Bone Mendez",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start/end: Pleasure Domes club, Battery Point",
+        "Target: ambushed van under Garver Bridge, Easter Basin, and mobile package recovery"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/T-Bone_Mendez_(mission)"
+    },
+    {
+      "id": "mike-toreno",
+      "title": "Mike Toreno",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start/end: Pleasure Domes club, Battery Point",
+        "Target: Easter Bay Airport grounds and stolen van",
+        "Target: Pay 'n' Spray objective to lose police"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Mike_Toreno_(mission)"
+    },
+    {
+      "id": "outrider",
+      "title": "Outrider",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage call",
+        "Pickup: Xoomer filling station and shipment van, Easter Basin",
+        "Targets: four convoy roadblocks",
+        "End: Loco Syndicate crack factory, Doherty"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Outrider"
+    },
+    {
+      "id": "snail-trail",
+      "title": "Snail Trail",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage",
+        "Pickup: adjacent Doherty construction site",
+        "Targets: Cranberry Station, San Fierro, and Market Station, Los Santos (reporter tail)",
+        "End: Yacht Harbor pier, Santa Maria Beach"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Snail_Trail"
+    },
+    {
+      "id": "ice-cold-killa",
+      "title": "Ice Cold Killa",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage",
+        "Target: Pleasure Domes club, Battery Point, including rooftop skylight",
+        "End: Jizzy's mobile escape and phone recovery"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/ice-cold-killa"
+    },
+    {
+      "id": "back-to-school",
+      "title": "Back to School",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/target/end: Driving School (Turning Tricks Advanced Motoring), Doherty"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/back-to-school"
+    },
+    {
+      "id": "pier-69",
+      "title": "Pier 69",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: rooftop overlooking Pier 69, Esplanade North",
+        "Targets: Pier 69 roof and waterfront; Ryder's escape by water and boat"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/pier-69"
+    },
+    {
+      "id": "toreno-s-last-flight",
+      "title": "Toreno's Last Flight",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Doherty Garage",
+        "Target: San Fierro Police Headquarters helipad, Downtown",
+        "End: helicopter interception along freeway, south of San Fierro"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Toreno%27s_Last_Flight"
+    },
+    {
+      "id": "mountain-cloud-boys",
+      "title": "Mountain Cloud Boys",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start/end: Woozie's betting shop apartment, Chinatown",
+        "Target: Blood Feather Triad meeting site and alley, Chinatown"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/mountain-cloud-boys"
+    },
+    {
+      "id": "ran-fa-li",
+      "title": "Ran Fa Li",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Woozie's betting shop apartment, Chinatown",
+        "Target: Easter Bay Airport underground car park",
+        "End: Esplanade North lockup"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Ran_Fa_Li_(mission)"
+    },
+    {
+      "id": "lure",
+      "title": "Lure",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Woozie's betting shop apartment, Chinatown",
+        "Target: sawmill in Angel Pine and countryside decoy checkpoint course",
+        "End: highway filling station after the final checkpoints"
+      ],
+      "source_url": "https://gta.wiki/w/Lure_(GTA_San_Andreas)"
+    },
+    {
+      "id": "amphibious-assault",
+      "title": "Amphibious Assault",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Woozie's betting shop apartment, Chinatown",
+        "Water access/end: Esplanade North docks by Pier 69",
+        "Target: underwater approach and Da Nang tanker moored offshore, San Fierro Bay"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Amphibious_Assault"
+    },
+    {
+      "id": "the-da-nang-thang",
+      "title": "The Da Nang Thang",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start: Woozie's betting shop apartment and rooftop, Chinatown",
+        "Target: Da Nang freighter, San Fierro Bay (cargo hold, container and bridge)",
+        "End: dinghies alongside freighter"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/The_Da_Nang_Thang"
+    },
+    {
+      "id": "yay-ka-boom-boom",
+      "title": "Yay Ka-Boom-Boom",
+      "chapter": "San Fierro",
+      "required": true,
+      "location_roles": [
+        "Start/end: Doherty Garage",
+        "Pickup: bomb shop, Downtown San Fierro",
+        "Target: Loco Syndicate crack factory, Doherty"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Yay_Ka-Boom-Boom"
+    },
+    {
+      "id": "zeroing-in",
+      "title": "Zeroing In",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/end: Doherty Garage",
+        "Target: tracked vehicle on San Fierro streets",
+        "Optional/asset unlock only: Wheel Arch Angels, Ocean Flats, and Wang Cars showroom"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/zeroing-in"
+    },
+    {
+      "id": "test-drive",
+      "title": "Test Drive",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/end: Doherty Garage",
+        "Target: Otto's Autos, Downtown San Fierro",
+        "Target: scripted pursuit route across San Fierro"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Test_Drive"
+    },
+    {
+      "id": "customs-fast-track",
+      "title": "Customs Fast Track",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/end: Doherty Garage",
+        "Target: Easter Basin Docks cargo crane and containers"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/customs-fast-track"
+    },
+    {
+      "id": "puncture-wounds",
+      "title": "Puncture Wounds",
+      "chapter": "San Fierro",
+      "required": false,
+      "location_roles": [
+        "Start/end: Doherty Garage",
+        "Target: moving Stratum on route toward Whetstone"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Puncture_Wounds"
+    },
+    {
+      "id": "monster",
+      "title": "Monster",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start/end: Toreno's Ranch, Tierra Robada",
+        "Target: timed off-road truck checkpoints, Tierra Robada"
+      ],
+      "source_url": "https://gta.wiki/w/Monster_(mission)"
+    },
+    {
+      "id": "highjack",
+      "title": "Highjack",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start: Toreno's Ranch, Tierra Robada",
+        "Target: moving tanker on the Garver Bridge / Foster Valley freeway corridor",
+        "End: Doherty Garage, San Fierro"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/highjack"
+    },
+    {
+      "id": "interdiction",
+      "title": "Interdiction",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start: Toreno's Ranch, Tierra Robada",
+        "Pickup: El Castillo del Diablo",
+        "Target: Arco del Oeste summit and helicopter rendezvous",
+        "Pickup: contraband drop north of Verdant Meadows",
+        "End: Las Brujas garage"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Interdiction"
+    },
+    {
+      "id": "verdant-meadows",
+      "title": "Verdant Meadows",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start: Toreno's Ranch, Tierra Robada",
+        "End: purchase marker at Verdant Meadows Aircraft Graveyard"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/verdant-meadows"
+    },
+    {
+      "id": "learning-to-fly",
+      "title": "Learning to Fly",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start/target/end: Pilot School and runway, Verdant Meadows",
+        "Target: prescribed flight-training airspace and marked landing areas"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/learning-to-fly"
+    },
+    {
+      "id": "n-o-e",
+      "title": "N.O.E.",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start/end: Verdant Meadows runway",
+        "Target: low-altitude delivery marker over Angel Pine"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/N.O.E."
+    },
+    {
+      "id": "stowaway",
+      "title": "Stowaway",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start: Verdant Meadows Aircraft Graveyard runway",
+        "Target: departing cargo plane and its interior",
+        "End: airborne exit by parachute; no fixed ground destination"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/stowaway"
+    },
+    {
+      "id": "black-project",
+      "title": "Black Project",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start: Verdant Meadows Aircraft Graveyard",
+        "Target: Area 69 surface compound and underground research laboratory",
+        "End: Arco del Oeste summit"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Black_Project"
+    },
+    {
+      "id": "green-goo",
+      "title": "Green Goo",
+      "chapter": "Desert",
+      "required": true,
+      "location_roles": [
+        "Start/end: Verdant Meadows Aircraft Graveyard",
+        "Target: moving military freight train, desert rail corridor"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Green_Goo"
+    },
+    {
+      "id": "fender-ketchup",
+      "title": "Fender Ketchup",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start/end: Four Dragons Casino and garage, The Strip",
+        "Target: driving within Las Venturas (no fixed route)"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/fender-ketchup"
+    },
+    {
+      "id": "explosive-situation",
+      "title": "Explosive Situation",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Target: Hunter Quarry excavation and scripted quarry exit",
+        "End: Guppy's drop point outside the quarry"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Explosive_Situation"
+    },
+    {
+      "id": "you-ve-had-your-chips",
+      "title": "You've Had Your Chips",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start/end: Four Dragons Casino, The Strip",
+        "Target: counterfeit casino-chip factory, Whitewood Estates"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/you-ve-had-your-chips"
+    },
+    {
+      "id": "don-peyote",
+      "title": "Don Peyote",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Pickup: Arco del Oeste",
+        "Target: Snake Farm, west of Verdant Meadows",
+        "End: Caligula's Palace, The Strip"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Don_Peyote"
+    },
+    {
+      "id": "architectural-espionage",
+      "title": "Architectural Espionage",
+      "chapter": "Las Venturas",
+      "required": false,
+      "location_roles": [
+        "Start/end: Four Dragons Casino, The Strip",
+        "Conditional pickup: camera on The Strip if not already carrying one",
+        "Target: Las Venturas City Planning Department offices and archives"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Architectural_Espionage"
+    },
+    {
+      "id": "key-to-her-heart",
+      "title": "Key to Her Heart",
+      "chapter": "Las Venturas",
+      "required": false,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Target: Caligula's Palace (tail starts)",
+        "Target: Sex Shop XXX, Redsands East (costume pickup)",
+        "End: Millie Perkins's house, Prickle Pine"
+      ],
+      "source_url": "https://gta.wiki/w/Key_to_Her_Heart"
+    },
+    {
+      "id": "dam-and-blast",
+      "title": "Dam and Blast",
+      "chapter": "Las Venturas",
+      "required": false,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Pickup/departure: Las Venturas Airport runway",
+        "Target: Sherman Dam quay, generator hall and control tower",
+        "End: Sherman Dam outlet channel (scripted exit)"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Dam_and_Blast"
+    },
+    {
+      "id": "cop-wheels",
+      "title": "Cop Wheels",
+      "chapter": "Las Venturas",
+      "required": false,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Targets: four marked police motorcycles at Las Venturas Hospital, V-Rock Hotel, Linden Station, and Las Venturas Police Department",
+        "End: moving Packer transport on Julius Thruway"
+      ],
+      "source_url": "https://gta.wiki/w/Cop_Wheels"
+    },
+    {
+      "id": "up-up-and-away",
+      "title": "Up, Up and Away!",
+      "chapter": "Las Venturas",
+      "required": false,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Target: K.A.C.C. Military Aviation Fuel Depot and helipad, Spinybed",
+        "Pickup: armored van in Rockshore East parking lot",
+        "End: Verdant Meadows Aircraft Graveyard"
+      ],
+      "source_url": "https://gta.wiki/w/Up,_Up_and_Away!"
+    },
+    {
+      "id": "intensive-care",
+      "title": "Intensive Care",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Caligula's Palace, The Strip",
+        "Target: Las Venturas Hospital",
+        "Target: mobile ambulance interception",
+        "End: Sindacco abattoir, Whitewood Estates"
+      ],
+      "source_url": "https://gta.wiki/w/Intensive_Care"
+    },
+    {
+      "id": "the-meat-business",
+      "title": "The Meat Business",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start/end: Caligula's Palace, The Strip",
+        "Target: Sindacco abattoir, Whitewood Estates"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/The_Meat_Business"
+    },
+    {
+      "id": "madd-dogg",
+      "title": "Madd Dogg",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start/target: Royal Casino roof and adjacent street, The Strip",
+        "Pickup: truck parked near the casino",
+        "End: Ivory Towers Drive-Thru Mental Clinic, Redsands East"
+      ],
+      "source_url": "https://gta.wiki/w/Madd_Dogg_(mission)"
+    },
+    {
+      "id": "fish-in-a-barrel",
+      "title": "Fish in a Barrel",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start/cutscene: Four Dragons Casino administrative suite, The Strip"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/fish-in-a-barrel"
+    },
+    {
+      "id": "misappropriation",
+      "title": "Misappropriation",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: C.R.A.S.H. residence, Prickle Pine",
+        "Target: Aldea Malvada ruins",
+        "End: dossier recovery site; an escaping target can shift this to Las Venturas"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Misappropriation"
+    },
+    {
+      "id": "freefall",
+      "title": "Freefall",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Caligula's Palace, The Strip",
+        "Pickup/end: Las Venturas Airport runway and hangar",
+        "Target: airborne Forelli jet interception"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/freefall"
+    },
+    {
+      "id": "high-noon",
+      "title": "High Noon",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Las Brujas ghost town and grave, El Castillo del Diablo",
+        "Target/end: Pulaski's moving escape route across desert roads"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/High_Noon"
+    },
+    {
+      "id": "saint-mark-s-bistro",
+      "title": "Saint Mark's Bistro",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Caligula's Palace, The Strip",
+        "Departure/end: Las Venturas Airport runway",
+        "Target: Marco's Bistro, Saint Mark's, Liberty City (scripted off-map interior)"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Saint_Mark%27s_Bistro"
+    },
+    {
+      "id": "breaking-the-bank-at-caligula-s",
+      "title": "Breaking the Bank at Caligula's",
+      "chapter": "Las Venturas",
+      "required": false,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Target: Caligula's Palace service corridors, generator room, vault and rooftop",
+        "Target: helicopter pickup on The Clown's Pocket roof",
+        "End: Verdant Meadows Aircraft Graveyard"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Breaking_the_Bank_at_Caligula%27s"
+    },
+    {
+      "id": "a-home-in-the-hills",
+      "title": "A Home in the Hills",
+      "chapter": "Las Venturas",
+      "required": true,
+      "location_roles": [
+        "Start: Four Dragons Casino, The Strip",
+        "Target: Madd Dogg's Mansion, Mulholland, including rooftop helipad and interior",
+        "End: Big Poppa's moving escape route through the Los Santos hills"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/A_Home_in_the_Hills"
+    },
+    {
+      "id": "vertical-bird",
+      "title": "Vertical Bird",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Madd Dogg's Mansion, Mulholland",
+        "Pickup: speedboat at The Panopticon",
+        "Target: aircraft carrier at Easter Basin Naval Station, San Fierro",
+        "Target: spy boats in Valle Ocultado, Tierra Robada",
+        "End: Verdant Meadows Aircraft Graveyard runway and hangar"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Vertical_Bird"
+    },
+    {
+      "id": "home-coming",
+      "title": "Home Coming",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Madd Dogg's Mansion, Mulholland",
+        "Pickup: Los Santos Police Headquarters, Pershing Square, Commerce",
+        "End: Grove Street, Ganton (neighborhood recapture)"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Home_Coming"
+    },
+    {
+      "id": "beat-down-on-b-dup",
+      "title": "Beat Down on B Dup",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Johnson House, Grove Street, Ganton",
+        "Target: B Dup's former address in Ganton",
+        "End: Glen Park gang territory and B Dup's new house"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Beat_Down_on_B_Dup"
+    },
+    {
+      "id": "cut-throat-business",
+      "title": "Cut Throat Business",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Madd Dogg's Mansion, Mulholland",
+        "Target: OG Loc's music-video shoot at Flint Water, Flint County, and scripted hovercraft pursuit",
+        "Target: Verona Beach transition to go-karts and scripted street pursuit",
+        "End: Blastin' Fools Records Building, Market / Temple boundary"
+      ],
+      "source_url": "https://gta.wiki/w/Cut_Throat_Business"
+    },
+    {
+      "id": "grove-4-life",
+      "title": "Grove 4 Life",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start/end: Sweet's House and Grove Street, Ganton",
+        "Targets: two Ballas territories, Idlewood"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Grove_4_Life"
+    },
+    {
+      "id": "riot",
+      "title": "Riot",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Madd Dogg's Mansion, Mulholland",
+        "End: Grove Street, Ganton (cross-city drive during the riot)"
+      ],
+      "source_url": "https://www.gtabase.com/gta-san-andreas/missions/riot"
+    },
+    {
+      "id": "los-desperados",
+      "title": "Los Desperados",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Rendezvous: Unity Station",
+        "Target/end: El Corona residential blocks, railroad-side houses and alleyways"
+      ],
+      "source_url": "https://www.grandtheftwiki.com/Los_Desperados"
+    },
+    {
+      "id": "end-of-the-line",
+      "title": "End of the Line",
+      "chapter": "Return to Los Santos",
+      "required": true,
+      "location_roles": [
+        "Start: Sweet's House, Grove Street, Ganton",
+        "Pickup: SWAT vehicle near Big Smoke’s Crack Fortress, East Los Santos",
+        "Target: Big Smoke's Crack Fortress, East Los Santos (interior and escape)",
+        "Target: scripted fire-truck pursuit and Sweet's rescue across Los Santos",
+        "End: overpass at Grove Street, Ganton (crash and closing sequence)"
+      ],
+      "source_url": "https://gta.wiki/w/End_of_the_Line"
+    }
+  ]
+}

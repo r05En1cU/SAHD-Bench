@@ -1,0 +1,12 @@
+numpy>=2.0
+scipy>=1.13
+rasterio>=1.4
+shapely>=2.1
+pyproj>=3.6
+requests>=2.32
+Pillow>=10
+networkx>=3.2
+scikit-image>=0.23
+lxml>=5
+geopandas>=1.0
+pyogrio>=0.9
